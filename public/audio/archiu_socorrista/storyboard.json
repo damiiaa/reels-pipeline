@@ -1,0 +1,659 @@
+{
+  "title": "El socorrista i la llum v2: Llei de Snell i principi de Fermat",
+  "version": 2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "durationTotal": 48.8,
+  "scenes": [
+    {
+      "id": "p1",
+      "start": 0,
+      "duration": 0.83,
+      "voice": "Algú s'està ofegant",
+      "look": "story",
+      "backdrop": "sea",
+      "characters": [
+        {
+          "kind": "dona",
+          "framing": "face",
+          "expressions": [
+            "scared",
+            "shocked"
+          ],
+          "states": [
+            "drown"
+          ],
+          "role": "victima"
+        }
+      ],
+      "visual": "dona-face-drown-impact",
+      "details": "Primer pla extrem, bombolles, push-in rapid i punch a 'ofegant'. Fotograma 0 = fotograma final del bucle.",
+      "sfx": [
+        {
+          "keyword": "ofegant",
+          "file": "impact"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "start": 0.83,
+      "duration": 0.57,
+      "voice": "a l'aigua,",
+      "look": "story",
+      "backdrop": "beach",
+      "characters": [
+        {
+          "kind": "dona",
+          "framing": "full",
+          "expressions": [
+            "scared",
+            "shocked"
+          ],
+          "states": [
+            "panic"
+          ],
+          "role": "victima"
+        },
+        {
+          "kind": "socorrista",
+          "framing": "full",
+          "expressions": [
+            "surprised",
+            "determined"
+          ],
+          "states": [
+            "idle"
+          ],
+          "role": "tu"
+        }
+      ],
+      "visual": "wide-whip-pan-sea-to-lifeguard",
+      "details": "Pla ample viatger: dona petita al mar -> whip-pan fins al socorrista.",
+      "sfx": []
+    },
+    {
+      "id": "p3",
+      "start": 1.4,
+      "duration": 0.8,
+      "voice": "i el teu instint,",
+      "look": "story",
+      "backdrop": "beach",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "bust",
+          "expressions": [
+            "surprised",
+            "determined"
+          ],
+          "states": [
+            "speak"
+          ],
+          "role": "tu"
+        }
+      ],
+      "visual": "lifeguard-bust-determined",
+      "details": "Vinyeta tense vermella a 'instint'.",
+      "sfx": [
+        {
+          "keyword": "instint",
+          "file": "alert"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "start": 2.2,
+      "duration": 0.7,
+      "voice": "ara mateix,",
+      "look": "story",
+      "backdrop": "sea",
+      "characters": [
+        {
+          "kind": "dona",
+          "framing": "face",
+          "expressions": [
+            "scared",
+            "shocked"
+          ],
+          "states": [
+            "panic"
+          ],
+          "role": "victima"
+        }
+      ],
+      "visual": "dona-face-panic",
+      "details": "Tall sec.",
+      "sfx": []
+    },
+    {
+      "id": "p5",
+      "start": 2.9,
+      "duration": 0.88,
+      "voice": "el mataria.",
+      "look": "story",
+      "backdrop": "beach",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "face",
+          "expressions": [
+            "shocked",
+            "scared"
+          ],
+          "states": [
+            "speak"
+          ],
+          "role": "tu"
+        }
+      ],
+      "visual": "lifeguard-face-eyes-shocked",
+      "details": "Punch-zoom a 'mataria'.",
+      "sfx": []
+    },
+    {
+      "id": "p6",
+      "start": 3.78,
+      "duration": 1.26,
+      "voice": "El teu cap et diu:",
+      "look": "story",
+      "backdrop": "beach",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "bust",
+          "expressions": [
+            "thinking",
+            "skeptical"
+          ],
+          "states": [
+            "think"
+          ],
+          "role": "tu"
+        }
+      ],
+      "visual": "lifeguard-thinking-bubble",
+      "details": "Bafarada de pensament amb fletxa recta. Mood warm.",
+      "sfx": []
+    },
+    {
+      "id": "p7",
+      "start": 5.04,
+      "duration": 3.14,
+      "voice": "línia recta. És la distància més curta, oi?",
+      "look": "math",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "face",
+          "expressions": [
+            "smug"
+          ],
+          "states": [
+            "idle"
+          ],
+          "role": "insignia"
+        },
+        {
+          "kind": "dona",
+          "framing": "face",
+          "expressions": [
+            "scared"
+          ],
+          "states": [
+            "panic"
+          ],
+          "role": "insignia"
+        }
+      ],
+      "visual": "zenital-blue-route-evolvePath",
+      "details": "Mapa zenital a pantalla completa (MathScene): sorra esquerra, aigua dreta; insígnies circulars amb cara. Ruta blava amb evolvePath a 'recta'; etiqueta camí més curt; transició zoom.",
+      "sfx": [
+        {
+          "keyword": "línia",
+          "file": "swipe"
+        },
+        {
+          "keyword": "recta",
+          "file": "click"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "start": 8.18,
+      "duration": 2.06,
+      "voice": "Però a l'arena corres molt més ràpid",
+      "look": "story",
+      "backdrop": "beach",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "full",
+          "expressions": [
+            "determined",
+            "angry"
+          ],
+          "states": [
+            "walk"
+          ],
+          "role": "tu"
+        }
+      ],
+      "visual": "lifeguard-running-trail",
+      "details": "Càmera de seguiment lateral amb Trail.",
+      "sfx": []
+    },
+    {
+      "id": "p9",
+      "start": 10.24,
+      "duration": 0.7,
+      "voice": "que nedant.",
+      "look": "story",
+      "backdrop": "sea",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "full",
+          "expressions": [
+            "sad",
+            "scared"
+          ],
+          "states": [
+            "swim"
+          ],
+          "role": "tu"
+        }
+      ],
+      "visual": "lifeguard-swim-slowmo",
+      "details": "Càmera lenta, expressió sad->scared.",
+      "sfx": [
+        {
+          "keyword": "nedant",
+          "file": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "start": 10.94,
+      "duration": 2.18,
+      "voice": "Si vas recte, perdràs els segons",
+      "look": "math",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "face",
+          "expressions": [
+            "scared"
+          ],
+          "states": [
+            "swim"
+          ],
+          "role": "insignia"
+        }
+      ],
+      "visual": "zenital-blue-runner-slows-in-water",
+      "details": "Mapa zenital a pantalla completa (MathScene): sorra esquerra, aigua dreta; insígnies circulars amb cara. Token blau lent a l'aigua amb Trail; Odometer coral amb +2,4 s [COMPROBAR].",
+      "sfx": []
+    },
+    {
+      "id": "p11",
+      "start": 13.12,
+      "duration": 1.18,
+      "voice": "que valen una vida.",
+      "look": "story",
+      "backdrop": "sea",
+      "characters": [
+        {
+          "kind": "dona",
+          "framing": "face",
+          "expressions": [
+            "sad",
+            "scared"
+          ],
+          "states": [
+            "drown"
+          ],
+          "role": "victima"
+        }
+      ],
+      "visual": "dona-face-drown-water-rising",
+      "details": "Mood tense; aigua que puja; rellotge en vermell.",
+      "sfx": [
+        {
+          "keyword": "vida",
+          "file": "alert"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "start": 14.3,
+      "duration": 4.1,
+      "voice": "Per tant, el camí guanyador es doblega de cop just a la vorera de l'aigua.",
+      "look": "math",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "face",
+          "expressions": [
+            "proud"
+          ],
+          "states": [
+            "walk"
+          ],
+          "role": "insignia"
+        },
+        {
+          "kind": "dona",
+          "framing": "face",
+          "expressions": [
+            "scared"
+          ],
+          "states": [
+            "panic"
+          ],
+          "role": "insignia"
+        }
+      ],
+      "visual": "zenital-amber-route-wins-duel",
+      "details": "Mapa zenital a pantalla completa (MathScene): sorra esquerra, aigua dreta; insígnies circulars amb cara. Ruta groga amb evolvePath a 'camí guanyador'; duel de cronòmetres; colze a la vorera il·luminat; push-in.",
+      "sfx": [
+        {
+          "keyword": "Per tant",
+          "file": "swipe"
+        },
+        {
+          "keyword": "doblega",
+          "file": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "start": 18.4,
+      "duration": 1.36,
+      "voice": "I aquí ve la bogeria.",
+      "look": "story",
+      "backdrop": "beach",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "bust",
+          "expressions": [
+            "surprised",
+            "mischief"
+          ],
+          "states": [
+            "speak"
+          ],
+          "role": "tu"
+        }
+      ],
+      "props": [
+        "bulb"
+      ],
+      "visual": "lifeguard-mindblown-bulb",
+      "details": "Prop bulb amb pop i punch a 'bogeria'.",
+      "sfx": []
+    },
+    {
+      "id": "p14",
+      "start": 19.76,
+      "duration": 6.9,
+      "voice": "La llum fa aquest mateix rescat a cada segon. Un raig làser entra a l'aigua, frena... i es torça.",
+      "look": "math",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "face",
+          "expressions": [
+            "thinking",
+            "surprised"
+          ],
+          "states": [
+            "idle"
+          ],
+          "role": "insignia"
+        }
+      ],
+      "visual": "optics-photon-laser-bends",
+      "details": "Insígnia del socorrista -> fotó; raig entra a l'aigua, frena i es torça amb evolvePath; normal puntejada; insígnia del socorrista a la cantonada.",
+      "sfx": [
+        {
+          "keyword": "llum",
+          "file": "pop"
+        },
+        {
+          "keyword": "làser",
+          "file": "click"
+        },
+        {
+          "keyword": "torça",
+          "file": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "start": 26.66,
+      "duration": 2.44,
+      "voice": "Aquest gir no és casual. Es diu",
+      "look": "math",
+      "visual": "refracted-ray-glow-punch",
+      "details": "Pols de glow al raig refractat; punch a 'casual'.",
+      "sfx": []
+    },
+    {
+      "id": "p16",
+      "start": 29.1,
+      "duration": 4.7,
+      "voice": "Llei de Snell. Quan la llum trepitja un medi més dens, s'apropa a la vertical.",
+      "look": "math",
+      "cabra": {
+        "rol": "explica",
+        "gestures": [
+          "explain",
+          "point",
+          "think"
+        ],
+        "expressions": [
+          "happy",
+          "smug",
+          "thinking"
+        ]
+      },
+      "visual": "katex-snell-arcs-cabra-explica",
+      "details": "FormulaBox n1 sin th1 = n2 sin th2; arcs evolvePath + getPointAtLength; n2=1,33 [COMPROBAR]; normal pulsa a 'vertical'; CabraExplica discreta a la cantonada (29,3-33,6).",
+      "sfx": [
+        {
+          "keyword": "Snell",
+          "file": "pop"
+        }
+      ]
+    },
+    {
+      "id": "p17",
+      "start": 33.8,
+      "duration": 2.6,
+      "voice": "I tot surt d'un sol principi, el de",
+      "look": "story",
+      "backdrop": "classroom",
+      "characters": [
+        {
+          "kind": "cientific",
+          "framing": "bust",
+          "expressions": [
+            "proud",
+            "smug"
+          ],
+          "states": [
+            "point"
+          ],
+          "role": "cameu"
+        }
+      ],
+      "props": [
+        "whiteboard"
+      ],
+      "visual": "scientist-cameo-whiteboard",
+      "details": "Cameu del cientific amb lip-sync.",
+      "sfx": []
+    },
+    {
+      "id": "p18",
+      "start": 36.4,
+      "duration": 0.54,
+      "voice": "Fermat.",
+      "look": "story",
+      "backdrop": "classroom",
+      "characters": [
+        {
+          "kind": "cientific",
+          "framing": "bust",
+          "expressions": [
+            "proud",
+            "smug"
+          ],
+          "states": [
+            "point"
+          ],
+          "role": "cameu"
+        }
+      ],
+      "visual": "fermat-bigstatement-punch",
+      "details": "BigStatement PRINCIPI DE FERMAT / MÍNIM TEMPS; punch fort.",
+      "sfx": [
+        {
+          "keyword": "Fermat",
+          "file": "impact"
+        }
+      ]
+    },
+    {
+      "id": "p19",
+      "start": 36.94,
+      "duration": 3.8,
+      "voice": "L'univers no busca el camí més curt, busca el camí més ràpid.",
+      "look": "math",
+      "characters": [
+        {
+          "kind": "dona",
+          "framing": "face",
+          "expressions": [
+            "scared",
+            "happy"
+          ],
+          "states": [
+            "idle"
+          ],
+          "role": "insignia"
+        }
+      ],
+      "cabra": {
+        "rol": "explica",
+        "gestures": [
+          "point",
+          "celebrate"
+        ],
+        "expressions": [
+          "smug",
+          "happy"
+        ]
+      },
+      "visual": "zenital-shortest-crossed-fastest-lit",
+      "details": "Mapa zenital a pantalla completa (MathScene): sorra esquerra, aigua dreta; insígnies circulars amb cara. Recta grisa tatxada a 'curt'; groga il·luminada a 'ràpid'; CabraExplica curta (38,9-40,6).",
+      "sfx": [
+        {
+          "keyword": "ràpid",
+          "file": "whoosh"
+        }
+      ]
+    },
+    {
+      "id": "p20",
+      "start": 40.74,
+      "duration": 0.98,
+      "voice": "Si t'ha volat el cap,",
+      "look": "story",
+      "backdrop": "beach",
+      "characters": [
+        {
+          "kind": "socorrista",
+          "framing": "bust",
+          "expressions": [
+            "shocked",
+            "laugh"
+          ],
+          "states": [
+            "speak"
+          ],
+          "role": "tu"
+        }
+      ],
+      "visual": "lifeguard-mindblown-burst",
+      "details": "Línies d'explosió i punch a 'volat'; la cabra entra corrent des de 41,5.",
+      "sfx": []
+    },
+    {
+      "id": "p21",
+      "start": 41.72,
+      "duration": 6.1,
+      "voice": "deixa un like i segueix-me. I a la propera vegada que el teu instint t'enganyi, recorda què fer quan",
+      "look": "story",
+      "backdrop": "beach",
+      "cabra": {
+        "rol": "cta",
+        "gestures": [
+          "celebrate",
+          "wave",
+          "thumbsUp",
+          "point"
+        ],
+        "expressions": [
+          "laugh",
+          "happy",
+          "wink",
+          "mischief"
+        ]
+      },
+      "visual": "cabra-cta-heart-follow-loop-zoom",
+      "details": "CabraCTA (start 41,5); gest de complicitat a 'instint'; a 'quan' zoom-through amb flash cap al fotograma 0 (P1). Cua loopTailS=1,0.",
+      "sfx": [
+        {
+          "keyword": "like",
+          "file": "pop"
+        },
+        {
+          "keyword": "segueix-me",
+          "file": "click"
+        },
+        {
+          "keyword": "quan",
+          "file": "whoosh"
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    "cut",
+    "whip",
+    "zoom",
+    "fade"
+  ],
+  "visualStyle": "story-v2-fullscreen + math-neon-zenital",
+  "colorPalette": [
+    "#07090E",
+    "#00F5D4",
+    "#8B5CF6",
+    "#F59E0B"
+  ],
+  "mascota": {
+    "apareix": true,
+    "rol": "explica",
+    "nota": "Proposta de l'agent: cabra discreta a l'explicació matemàtica (P16 ~4 s, P19 ~2 s) i CabraCTA al final (P21)."
+  }
+}

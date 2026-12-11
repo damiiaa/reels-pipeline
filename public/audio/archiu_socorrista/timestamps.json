@@ -1,0 +1,762 @@
+{
+  "duration": 47.819,
+  "full_text": "Algú s'està ofegant a l'aigua, i el teu instint, ara mateix, el mataria. El teu cap et diu: línia recta. És la distància més curta, oi? Però a l'arena corres molt més ràpid que nedant. Si vas recte, perdràs els segons que valen una vida. Per tant, el camí guanyador es doblega de cop just a la vorera de l'aigua. I aquí ve la bogeria. La llum fa aquest mateix rescat a cada segon. Un raig làser entra a l'aigua, frena... i es torça. Aquest gir no és casual. Es diu Llei de Snell. Quan la llum trepitja un medi més dens, s'apropa a la vertical. I tot surt d'un sol principi, el de Fermat. L'univers no busca el camí més curt, busca el camí més ràpid. Si t'ha volat el cap, deixa un like i segueix-me. I a la propera vegada que el teu instint t'enganyi, recorda què fer quan",
+  "audio": "audio/veu.wav",
+  "words": [
+    {
+      "word": "Algú",
+      "start": 0.0,
+      "end": 0.175
+    },
+    {
+      "word": "s'està",
+      "start": 0.175,
+      "end": 0.437
+    },
+    {
+      "word": "ofegant",
+      "start": 0.437,
+      "end": 0.743
+    },
+    {
+      "word": "a",
+      "start": 0.743,
+      "end": 0.83
+    },
+    {
+      "word": "l'aigua,",
+      "start": 0.83,
+      "end": 1.18
+    },
+    {
+      "word": "i",
+      "start": 1.3,
+      "end": 1.4
+    },
+    {
+      "word": "el",
+      "start": 1.4,
+      "end": 1.54
+    },
+    {
+      "word": "teu",
+      "start": 1.54,
+      "end": 1.7
+    },
+    {
+      "word": "instint,",
+      "start": 1.7,
+      "end": 2.18
+    },
+    {
+      "word": "ara",
+      "start": 2.2,
+      "end": 2.4
+    },
+    {
+      "word": "mateix,",
+      "start": 2.4,
+      "end": 2.84
+    },
+    {
+      "word": "el",
+      "start": 2.9,
+      "end": 3.18
+    },
+    {
+      "word": "mataria.",
+      "start": 3.18,
+      "end": 3.78
+    },
+    {
+      "word": "El",
+      "start": 3.78,
+      "end": 4.28
+    },
+    {
+      "word": "teu",
+      "start": 4.28,
+      "end": 4.42
+    },
+    {
+      "word": "cap",
+      "start": 4.42,
+      "end": 4.7
+    },
+    {
+      "word": "et",
+      "start": 4.7,
+      "end": 4.88
+    },
+    {
+      "word": "diu:",
+      "start": 4.88,
+      "end": 5.04
+    },
+    {
+      "word": "línia",
+      "start": 5.04,
+      "end": 5.7
+    },
+    {
+      "word": "recta.",
+      "start": 5.7,
+      "end": 6.14
+    },
+    {
+      "word": "És",
+      "start": 6.16,
+      "end": 6.62
+    },
+    {
+      "word": "la",
+      "start": 6.62,
+      "end": 6.74
+    },
+    {
+      "word": "distància",
+      "start": 6.74,
+      "end": 7.08
+    },
+    {
+      "word": "més",
+      "start": 7.08,
+      "end": 7.2
+    },
+    {
+      "word": "curta,",
+      "start": 7.2,
+      "end": 7.56
+    },
+    {
+      "word": "oi?",
+      "start": 7.62,
+      "end": 8.04
+    },
+    {
+      "word": "Però",
+      "start": 8.18,
+      "end": 8.66
+    },
+    {
+      "word": "a",
+      "start": 8.66,
+      "end": 8.76
+    },
+    {
+      "word": "l'arena",
+      "start": 8.76,
+      "end": 8.92
+    },
+    {
+      "word": "corres",
+      "start": 8.92,
+      "end": 9.42
+    },
+    {
+      "word": "molt",
+      "start": 9.42,
+      "end": 9.68
+    },
+    {
+      "word": "més",
+      "start": 9.68,
+      "end": 9.88
+    },
+    {
+      "word": "ràpid",
+      "start": 9.88,
+      "end": 10.24
+    },
+    {
+      "word": "que",
+      "start": 10.24,
+      "end": 10.48
+    },
+    {
+      "word": "nedant.",
+      "start": 10.48,
+      "end": 10.8
+    },
+    {
+      "word": "Si",
+      "start": 10.94,
+      "end": 11.3
+    },
+    {
+      "word": "vas",
+      "start": 11.3,
+      "end": 11.44
+    },
+    {
+      "word": "recte,",
+      "start": 11.44,
+      "end": 11.86
+    },
+    {
+      "word": "perdràs",
+      "start": 11.86,
+      "end": 12.38
+    },
+    {
+      "word": "els",
+      "start": 12.38,
+      "end": 12.66
+    },
+    {
+      "word": "segons",
+      "start": 12.66,
+      "end": 13.12
+    },
+    {
+      "word": "que",
+      "start": 13.12,
+      "end": 13.42
+    },
+    {
+      "word": "valen",
+      "start": 13.42,
+      "end": 13.74
+    },
+    {
+      "word": "una",
+      "start": 13.74,
+      "end": 13.84
+    },
+    {
+      "word": "vida.",
+      "start": 13.84,
+      "end": 14.3
+    },
+    {
+      "word": "Per",
+      "start": 14.3,
+      "end": 14.62
+    },
+    {
+      "word": "tant,",
+      "start": 14.62,
+      "end": 14.88
+    },
+    {
+      "word": "el",
+      "start": 14.96,
+      "end": 15.12
+    },
+    {
+      "word": "camí",
+      "start": 15.12,
+      "end": 15.34
+    },
+    {
+      "word": "guanyador",
+      "start": 15.34,
+      "end": 15.72
+    },
+    {
+      "word": "es",
+      "start": 15.72,
+      "end": 16.32
+    },
+    {
+      "word": "doblega",
+      "start": 16.32,
+      "end": 16.76
+    },
+    {
+      "word": "de",
+      "start": 16.76,
+      "end": 16.84
+    },
+    {
+      "word": "cop",
+      "start": 16.84,
+      "end": 17.02
+    },
+    {
+      "word": "just",
+      "start": 17.02,
+      "end": 17.28
+    },
+    {
+      "word": "a",
+      "start": 17.28,
+      "end": 17.5
+    },
+    {
+      "word": "la",
+      "start": 17.5,
+      "end": 17.56
+    },
+    {
+      "word": "vorera",
+      "start": 17.56,
+      "end": 17.8
+    },
+    {
+      "word": "de",
+      "start": 17.8,
+      "end": 17.98
+    },
+    {
+      "word": "l'aigua.",
+      "start": 17.98,
+      "end": 18.3
+    },
+    {
+      "word": "I",
+      "start": 18.4,
+      "end": 18.84
+    },
+    {
+      "word": "aquí",
+      "start": 18.84,
+      "end": 18.98
+    },
+    {
+      "word": "ve",
+      "start": 18.98,
+      "end": 19.1
+    },
+    {
+      "word": "la",
+      "start": 19.1,
+      "end": 19.2
+    },
+    {
+      "word": "bogeria.",
+      "start": 19.2,
+      "end": 19.5
+    },
+    {
+      "word": "La",
+      "start": 19.76,
+      "end": 19.92
+    },
+    {
+      "word": "llum",
+      "start": 19.92,
+      "end": 20.16
+    },
+    {
+      "word": "fa",
+      "start": 20.16,
+      "end": 20.38
+    },
+    {
+      "word": "aquest",
+      "start": 20.38,
+      "end": 20.94
+    },
+    {
+      "word": "mateix",
+      "start": 20.94,
+      "end": 21.48
+    },
+    {
+      "word": "rescat",
+      "start": 21.48,
+      "end": 22.04
+    },
+    {
+      "word": "a",
+      "start": 22.04,
+      "end": 22.1
+    },
+    {
+      "word": "cada",
+      "start": 22.1,
+      "end": 22.4
+    },
+    {
+      "word": "segon.",
+      "start": 22.4,
+      "end": 22.8
+    },
+    {
+      "word": "Un",
+      "start": 22.86,
+      "end": 23.34
+    },
+    {
+      "word": "raig",
+      "start": 23.34,
+      "end": 23.52
+    },
+    {
+      "word": "làser",
+      "start": 23.52,
+      "end": 23.84
+    },
+    {
+      "word": "entra",
+      "start": 23.84,
+      "end": 24.22
+    },
+    {
+      "word": "a",
+      "start": 24.22,
+      "end": 24.36
+    },
+    {
+      "word": "l'aigua,",
+      "start": 24.36,
+      "end": 24.68
+    },
+    {
+      "word": "frena...",
+      "start": 24.74,
+      "end": 25.42
+    },
+    {
+      "word": "i",
+      "start": 25.42,
+      "end": 25.92
+    },
+    {
+      "word": "es",
+      "start": 25.92,
+      "end": 26.0
+    },
+    {
+      "word": "torça.",
+      "start": 26.0,
+      "end": 26.66
+    },
+    {
+      "word": "Aquest",
+      "start": 26.66,
+      "end": 27.22
+    },
+    {
+      "word": "gir",
+      "start": 27.22,
+      "end": 27.44
+    },
+    {
+      "word": "no",
+      "start": 27.44,
+      "end": 27.68
+    },
+    {
+      "word": "és",
+      "start": 27.68,
+      "end": 27.94
+    },
+    {
+      "word": "casual.",
+      "start": 27.94,
+      "end": 28.18
+    },
+    {
+      "word": "Es",
+      "start": 28.46,
+      "end": 28.9
+    },
+    {
+      "word": "diu",
+      "start": 28.9,
+      "end": 29.1
+    },
+    {
+      "word": "Llei",
+      "start": 29.1,
+      "end": 29.427
+    },
+    {
+      "word": "de",
+      "start": 29.427,
+      "end": 29.59
+    },
+    {
+      "word": "Snell.",
+      "start": 29.59,
+      "end": 30.08
+    },
+    {
+      "word": "Quan",
+      "start": 30.18,
+      "end": 30.62
+    },
+    {
+      "word": "la",
+      "start": 30.62,
+      "end": 30.76
+    },
+    {
+      "word": "llum",
+      "start": 30.76,
+      "end": 30.94
+    },
+    {
+      "word": "trepitja",
+      "start": 30.94,
+      "end": 31.32
+    },
+    {
+      "word": "un",
+      "start": 31.32,
+      "end": 31.42
+    },
+    {
+      "word": "medi",
+      "start": 31.42,
+      "end": 31.64
+    },
+    {
+      "word": "més",
+      "start": 31.64,
+      "end": 32.04
+    },
+    {
+      "word": "dens,",
+      "start": 32.04,
+      "end": 32.42
+    },
+    {
+      "word": "s'apropa",
+      "start": 32.56,
+      "end": 33.18
+    },
+    {
+      "word": "a",
+      "start": 33.18,
+      "end": 33.232
+    },
+    {
+      "word": "la",
+      "start": 33.232,
+      "end": 33.285
+    },
+    {
+      "word": "vertical.",
+      "start": 33.285,
+      "end": 33.52
+    },
+    {
+      "word": "I",
+      "start": 33.8,
+      "end": 34.18
+    },
+    {
+      "word": "tot",
+      "start": 34.18,
+      "end": 34.32
+    },
+    {
+      "word": "surt",
+      "start": 34.32,
+      "end": 34.6
+    },
+    {
+      "word": "d'un",
+      "start": 34.6,
+      "end": 35.02
+    },
+    {
+      "word": "sol",
+      "start": 35.02,
+      "end": 35.2
+    },
+    {
+      "word": "principi,",
+      "start": 35.2,
+      "end": 35.84
+    },
+    {
+      "word": "el",
+      "start": 35.84,
+      "end": 36.28
+    },
+    {
+      "word": "de",
+      "start": 36.28,
+      "end": 36.4
+    },
+    {
+      "word": "Fermat.",
+      "start": 36.4,
+      "end": 36.78
+    },
+    {
+      "word": "L'univers",
+      "start": 36.94,
+      "end": 37.34
+    },
+    {
+      "word": "no",
+      "start": 37.34,
+      "end": 37.6
+    },
+    {
+      "word": "busca",
+      "start": 37.6,
+      "end": 37.92
+    },
+    {
+      "word": "el",
+      "start": 37.92,
+      "end": 38.06
+    },
+    {
+      "word": "camí",
+      "start": 38.06,
+      "end": 38.3
+    },
+    {
+      "word": "més",
+      "start": 38.3,
+      "end": 38.42
+    },
+    {
+      "word": "curt,",
+      "start": 38.42,
+      "end": 38.68
+    },
+    {
+      "word": "busca",
+      "start": 38.82,
+      "end": 39.22
+    },
+    {
+      "word": "el",
+      "start": 39.22,
+      "end": 39.6
+    },
+    {
+      "word": "camí",
+      "start": 39.6,
+      "end": 39.96
+    },
+    {
+      "word": "més",
+      "start": 39.96,
+      "end": 40.14
+    },
+    {
+      "word": "ràpid.",
+      "start": 40.14,
+      "end": 40.5
+    },
+    {
+      "word": "Si",
+      "start": 40.74,
+      "end": 41.0
+    },
+    {
+      "word": "t'ha",
+      "start": 41.0,
+      "end": 41.18
+    },
+    {
+      "word": "volat",
+      "start": 41.18,
+      "end": 41.36
+    },
+    {
+      "word": "el",
+      "start": 41.36,
+      "end": 41.44
+    },
+    {
+      "word": "cap,",
+      "start": 41.44,
+      "end": 41.62
+    },
+    {
+      "word": "deixa",
+      "start": 41.72,
+      "end": 41.88
+    },
+    {
+      "word": "un",
+      "start": 41.88,
+      "end": 42.02
+    },
+    {
+      "word": "like",
+      "start": 42.02,
+      "end": 42.22
+    },
+    {
+      "word": "i",
+      "start": 42.22,
+      "end": 42.48
+    },
+    {
+      "word": "segueix-me.",
+      "start": 42.48,
+      "end": 42.88
+    },
+    {
+      "word": "I",
+      "start": 43.04,
+      "end": 43.34
+    },
+    {
+      "word": "a",
+      "start": 43.34,
+      "end": 43.427
+    },
+    {
+      "word": "la",
+      "start": 43.427,
+      "end": 43.515
+    },
+    {
+      "word": "propera",
+      "start": 43.515,
+      "end": 43.82
+    },
+    {
+      "word": "vegada",
+      "start": 43.82,
+      "end": 44.1
+    },
+    {
+      "word": "que",
+      "start": 44.1,
+      "end": 44.24
+    },
+    {
+      "word": "el",
+      "start": 44.24,
+      "end": 44.32
+    },
+    {
+      "word": "teu",
+      "start": 44.32,
+      "end": 44.5
+    },
+    {
+      "word": "instint",
+      "start": 44.5,
+      "end": 44.88
+    },
+    {
+      "word": "t'enganyi,",
+      "start": 44.88,
+      "end": 45.36
+    },
+    {
+      "word": "recorda",
+      "start": 45.46,
+      "end": 46.28
+    },
+    {
+      "word": "què",
+      "start": 46.28,
+      "end": 46.36
+    },
+    {
+      "word": "fer",
+      "start": 46.36,
+      "end": 46.58
+    },
+    {
+      "word": "quan",
+      "start": 46.58,
+      "end": 47.0
+    }
+  ]
+}

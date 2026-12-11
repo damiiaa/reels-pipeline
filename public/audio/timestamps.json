@@ -1,0 +1,1557 @@
+{
+  "duration": 87.02,
+  "full_text": "L'escena que va deixar mig món amb la boca oberta al GTA 6 no és cap tiroteig: és com es mou aquest cabell. I el secret és la fórmula més famosa de Física de Batxillerat. El més fort és que aquí no hi ha cap animació gravada: per la teva consola, aquesta cabellera són milers de molles invisibles. Però si només hi apliquessis la fórmula de la molla tal com la fem a classe, passaria un desastre amb el cabell que t'explic al final. Als jocs antics, el cabell era un bloc rígid com un casc de Playmobil perquè animar 100.000 pèls a mà és impossible. Per tant, el motor de GTA 6 divideix cada floc de cabell en desenes de petits segments units per molles i aplica la llei de Hooke en temps real. Segons la llei de Hooke, la força elàstica és igual a menys la constant de rigidesa multiplicada per l'estirament. Quan el personatge gira el cap o va en un descapotable, el primer nus s'estira, estira la molla del següent i la tensió viatja de dalt a baix de la cabellera creant aquest moviment natural. I quin és el desastre si només poses aquesta fórmula? Que crea un moviment harmònic simple perfecte: com que l'energia es conserva, després d'un sol salt el cabell es quedaria botant amunt i avall fins a l'infinit. Per evitar-ho, la consola hi afegeix una força d'amortiment o fregament proporcional a la velocitat, de manera que l'equació completa va dissipant l'energia fins que el cabell s'atura suaument sobre les espatlles. Ara bé, si això et sembla càlcul pur, no t'imagines la fórmula de Matemàtiques de Selectivitat que fa servir la policia del joc per saber si t'ha vist o si estàs amagat darrere seu. Però això ho veurem a la part 4. Segueix-me per no perdre-t'ho, perquè ara ja saps per què...",
+  "audio": "audio/veu.wav",
+  "words": [
+    {
+      "word": "L'escena",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "word": "que",
+      "start": 0.54,
+      "end": 0.64
+    },
+    {
+      "word": "va",
+      "start": 0.64,
+      "end": 0.68
+    },
+    {
+      "word": "deixar",
+      "start": 0.68,
+      "end": 0.9
+    },
+    {
+      "word": "mig",
+      "start": 0.9,
+      "end": 0.93
+    },
+    {
+      "word": "món",
+      "start": 0.93,
+      "end": 1.44
+    },
+    {
+      "word": "amb",
+      "start": 1.44,
+      "end": 1.62
+    },
+    {
+      "word": "la",
+      "start": 1.62,
+      "end": 1.68
+    },
+    {
+      "word": "boca",
+      "start": 1.68,
+      "end": 1.82
+    },
+    {
+      "word": "oberta",
+      "start": 1.82,
+      "end": 2.16
+    },
+    {
+      "word": "al",
+      "start": 2.16,
+      "end": 2.42
+    },
+    {
+      "word": "GTA",
+      "start": 2.42,
+      "end": 2.64
+    },
+    {
+      "word": "6",
+      "start": 2.64,
+      "end": 2.9
+    },
+    {
+      "word": "no",
+      "start": 2.9,
+      "end": 3.22
+    },
+    {
+      "word": "és",
+      "start": 3.22,
+      "end": 3.44
+    },
+    {
+      "word": "cap",
+      "start": 3.44,
+      "end": 3.64
+    },
+    {
+      "word": "tiroteig:",
+      "start": 3.64,
+      "end": 4.16
+    },
+    {
+      "word": "és",
+      "start": 4.24,
+      "end": 4.48
+    },
+    {
+      "word": "com",
+      "start": 4.48,
+      "end": 4.76
+    },
+    {
+      "word": "es",
+      "start": 4.76,
+      "end": 4.9
+    },
+    {
+      "word": "mou",
+      "start": 4.9,
+      "end": 5.16
+    },
+    {
+      "word": "aquest",
+      "start": 5.16,
+      "end": 5.56
+    },
+    {
+      "word": "cabell.",
+      "start": 5.56,
+      "end": 6.16
+    },
+    {
+      "word": "I",
+      "start": 6.2,
+      "end": 6.34
+    },
+    {
+      "word": "el",
+      "start": 6.34,
+      "end": 6.5
+    },
+    {
+      "word": "secret",
+      "start": 6.5,
+      "end": 6.8
+    },
+    {
+      "word": "és",
+      "start": 6.8,
+      "end": 7.16
+    },
+    {
+      "word": "la",
+      "start": 7.16,
+      "end": 7.26
+    },
+    {
+      "word": "fórmula",
+      "start": 7.26,
+      "end": 7.84
+    },
+    {
+      "word": "més",
+      "start": 7.84,
+      "end": 8.3
+    },
+    {
+      "word": "famosa",
+      "start": 8.3,
+      "end": 8.8
+    },
+    {
+      "word": "de",
+      "start": 8.8,
+      "end": 9.06
+    },
+    {
+      "word": "Física",
+      "start": 9.06,
+      "end": 9.3
+    },
+    {
+      "word": "de",
+      "start": 9.3,
+      "end": 9.5
+    },
+    {
+      "word": "Batxillerat.",
+      "start": 9.5,
+      "end": 9.9
+    },
+    {
+      "word": "El",
+      "start": 10.085,
+      "end": 10.15
+    },
+    {
+      "word": "més",
+      "start": 10.15,
+      "end": 10.29
+    },
+    {
+      "word": "fort",
+      "start": 10.29,
+      "end": 10.59
+    },
+    {
+      "word": "és",
+      "start": 10.59,
+      "end": 10.83
+    },
+    {
+      "word": "que",
+      "start": 10.83,
+      "end": 10.97
+    },
+    {
+      "word": "aquí",
+      "start": 10.97,
+      "end": 11.17
+    },
+    {
+      "word": "no",
+      "start": 11.17,
+      "end": 11.49
+    },
+    {
+      "word": "hi",
+      "start": 11.49,
+      "end": 11.59
+    },
+    {
+      "word": "ha",
+      "start": 11.59,
+      "end": 11.69
+    },
+    {
+      "word": "cap",
+      "start": 11.69,
+      "end": 11.83
+    },
+    {
+      "word": "animació",
+      "start": 11.83,
+      "end": 12.25
+    },
+    {
+      "word": "gravada:",
+      "start": 12.25,
+      "end": 12.65
+    },
+    {
+      "word": "per",
+      "start": 12.79,
+      "end": 12.87
+    },
+    {
+      "word": "la",
+      "start": 12.87,
+      "end": 13.01
+    },
+    {
+      "word": "teva",
+      "start": 13.01,
+      "end": 13.21
+    },
+    {
+      "word": "consola,",
+      "start": 13.21,
+      "end": 13.73
+    },
+    {
+      "word": "aquesta",
+      "start": 13.77,
+      "end": 14.15
+    },
+    {
+      "word": "cabellera",
+      "start": 14.15,
+      "end": 15.01
+    },
+    {
+      "word": "són",
+      "start": 15.01,
+      "end": 15.33
+    },
+    {
+      "word": "milers",
+      "start": 15.33,
+      "end": 15.89
+    },
+    {
+      "word": "de",
+      "start": 15.89,
+      "end": 15.99
+    },
+    {
+      "word": "molles",
+      "start": 15.99,
+      "end": 16.39
+    },
+    {
+      "word": "invisibles.",
+      "start": 16.39,
+      "end": 16.89
+    },
+    {
+      "word": "Però",
+      "start": 17.13,
+      "end": 17.28
+    },
+    {
+      "word": "si",
+      "start": 17.28,
+      "end": 17.4
+    },
+    {
+      "word": "només",
+      "start": 17.4,
+      "end": 17.58
+    },
+    {
+      "word": "hi",
+      "start": 17.58,
+      "end": 17.74
+    },
+    {
+      "word": "apliquessis",
+      "start": 17.74,
+      "end": 18.26
+    },
+    {
+      "word": "la",
+      "start": 18.26,
+      "end": 18.42
+    },
+    {
+      "word": "fórmula",
+      "start": 18.42,
+      "end": 18.82
+    },
+    {
+      "word": "de",
+      "start": 18.82,
+      "end": 18.9
+    },
+    {
+      "word": "la",
+      "start": 18.9,
+      "end": 18.94
+    },
+    {
+      "word": "molla",
+      "start": 18.94,
+      "end": 19.22
+    },
+    {
+      "word": "tal",
+      "start": 19.22,
+      "end": 19.44
+    },
+    {
+      "word": "com",
+      "start": 19.44,
+      "end": 19.66
+    },
+    {
+      "word": "la",
+      "start": 19.66,
+      "end": 19.8
+    },
+    {
+      "word": "fem",
+      "start": 19.8,
+      "end": 19.9
+    },
+    {
+      "word": "a",
+      "start": 19.9,
+      "end": 19.96
+    },
+    {
+      "word": "classe,",
+      "start": 19.96,
+      "end": 20.18
+    },
+    {
+      "word": "passaria",
+      "start": 20.4,
+      "end": 20.75
+    },
+    {
+      "word": "un",
+      "start": 20.75,
+      "end": 20.87
+    },
+    {
+      "word": "desastre",
+      "start": 20.87,
+      "end": 21.25
+    },
+    {
+      "word": "amb",
+      "start": 21.25,
+      "end": 21.57
+    },
+    {
+      "word": "el",
+      "start": 21.57,
+      "end": 21.69
+    },
+    {
+      "word": "cabell",
+      "start": 21.69,
+      "end": 21.97
+    },
+    {
+      "word": "que",
+      "start": 21.97,
+      "end": 22.27
+    },
+    {
+      "word": "t'explic",
+      "start": 22.27,
+      "end": 22.81
+    },
+    {
+      "word": "al",
+      "start": 22.81,
+      "end": 23.11
+    },
+    {
+      "word": "final.",
+      "start": 23.11,
+      "end": 23.33
+    },
+    {
+      "word": "Als",
+      "start": 23.605,
+      "end": 23.7
+    },
+    {
+      "word": "jocs",
+      "start": 23.7,
+      "end": 23.86
+    },
+    {
+      "word": "antics,",
+      "start": 23.86,
+      "end": 24.24
+    },
+    {
+      "word": "el",
+      "start": 24.28,
+      "end": 24.4
+    },
+    {
+      "word": "cabell",
+      "start": 24.4,
+      "end": 24.64
+    },
+    {
+      "word": "era",
+      "start": 24.64,
+      "end": 24.78
+    },
+    {
+      "word": "un",
+      "start": 24.78,
+      "end": 24.94
+    },
+    {
+      "word": "bloc",
+      "start": 24.94,
+      "end": 25.2
+    },
+    {
+      "word": "rígid",
+      "start": 25.2,
+      "end": 25.56
+    },
+    {
+      "word": "com",
+      "start": 25.56,
+      "end": 25.74
+    },
+    {
+      "word": "un",
+      "start": 25.74,
+      "end": 25.92
+    },
+    {
+      "word": "casc",
+      "start": 25.92,
+      "end": 26.3
+    },
+    {
+      "word": "de",
+      "start": 26.3,
+      "end": 26.33
+    },
+    {
+      "word": "Playmobil",
+      "start": 26.33,
+      "end": 26.72
+    },
+    {
+      "word": "perquè",
+      "start": 26.72,
+      "end": 27.14
+    },
+    {
+      "word": "animar",
+      "start": 27.14,
+      "end": 27.9
+    },
+    {
+      "word": "100.000",
+      "start": 28.12,
+      "end": 28.52
+    },
+    {
+      "word": "pèls",
+      "start": 28.52,
+      "end": 28.76
+    },
+    {
+      "word": "a",
+      "start": 28.76,
+      "end": 29.02
+    },
+    {
+      "word": "mà",
+      "start": 29.02,
+      "end": 29.22
+    },
+    {
+      "word": "és",
+      "start": 29.22,
+      "end": 29.52
+    },
+    {
+      "word": "impossible.",
+      "start": 29.52,
+      "end": 29.82
+    },
+    {
+      "word": "Per",
+      "start": 30.18,
+      "end": 30.26
+    },
+    {
+      "word": "tant,",
+      "start": 30.26,
+      "end": 30.46
+    },
+    {
+      "word": "el",
+      "start": 30.6,
+      "end": 30.7
+    },
+    {
+      "word": "motor",
+      "start": 30.7,
+      "end": 30.92
+    },
+    {
+      "word": "de",
+      "start": 30.92,
+      "end": 31.1
+    },
+    {
+      "word": "GTA",
+      "start": 31.1,
+      "end": 31.28
+    },
+    {
+      "word": "6",
+      "start": 31.28,
+      "end": 31.48
+    },
+    {
+      "word": "divideix",
+      "start": 31.48,
+      "end": 31.98
+    },
+    {
+      "word": "cada",
+      "start": 31.98,
+      "end": 32.3
+    },
+    {
+      "word": "floc",
+      "start": 32.3,
+      "end": 32.66
+    },
+    {
+      "word": "de",
+      "start": 32.66,
+      "end": 32.76
+    },
+    {
+      "word": "cabell",
+      "start": 32.76,
+      "end": 33.12
+    },
+    {
+      "word": "en",
+      "start": 33.12,
+      "end": 33.38
+    },
+    {
+      "word": "desenes",
+      "start": 33.38,
+      "end": 33.88
+    },
+    {
+      "word": "de",
+      "start": 33.88,
+      "end": 33.94
+    },
+    {
+      "word": "petits",
+      "start": 33.94,
+      "end": 34.36
+    },
+    {
+      "word": "segments",
+      "start": 34.36,
+      "end": 34.76
+    },
+    {
+      "word": "units",
+      "start": 34.76,
+      "end": 35.2
+    },
+    {
+      "word": "per",
+      "start": 35.2,
+      "end": 35.58
+    },
+    {
+      "word": "molles",
+      "start": 35.58,
+      "end": 35.96
+    },
+    {
+      "word": "i",
+      "start": 35.96,
+      "end": 36.26
+    },
+    {
+      "word": "aplica",
+      "start": 36.26,
+      "end": 36.78
+    },
+    {
+      "word": "la",
+      "start": 36.78,
+      "end": 36.9
+    },
+    {
+      "word": "llei",
+      "start": 36.9,
+      "end": 37.12
+    },
+    {
+      "word": "de",
+      "start": 37.12,
+      "end": 37.16
+    },
+    {
+      "word": "Hooke",
+      "start": 37.16,
+      "end": 37.44
+    },
+    {
+      "word": "en",
+      "start": 37.44,
+      "end": 37.7
+    },
+    {
+      "word": "temps",
+      "start": 37.7,
+      "end": 37.88
+    },
+    {
+      "word": "real.",
+      "start": 37.88,
+      "end": 38.18
+    },
+    {
+      "word": "Segons",
+      "start": 38.395,
+      "end": 38.65
+    },
+    {
+      "word": "la",
+      "start": 38.65,
+      "end": 38.77
+    },
+    {
+      "word": "llei",
+      "start": 38.77,
+      "end": 38.93
+    },
+    {
+      "word": "de",
+      "start": 38.93,
+      "end": 39.05
+    },
+    {
+      "word": "Hooke,",
+      "start": 39.05,
+      "end": 39.25
+    },
+    {
+      "word": "la",
+      "start": 39.37,
+      "end": 39.47
+    },
+    {
+      "word": "força",
+      "start": 39.47,
+      "end": 39.67
+    },
+    {
+      "word": "elàstica",
+      "start": 39.67,
+      "end": 40.03
+    },
+    {
+      "word": "és",
+      "start": 40.03,
+      "end": 40.15
+    },
+    {
+      "word": "igual",
+      "start": 40.15,
+      "end": 40.35
+    },
+    {
+      "word": "a",
+      "start": 40.35,
+      "end": 40.57
+    },
+    {
+      "word": "menys",
+      "start": 40.57,
+      "end": 41.01
+    },
+    {
+      "word": "la",
+      "start": 41.01,
+      "end": 41.11
+    },
+    {
+      "word": "constant",
+      "start": 41.11,
+      "end": 41.47
+    },
+    {
+      "word": "de",
+      "start": 41.47,
+      "end": 41.63
+    },
+    {
+      "word": "rigidesa",
+      "start": 41.63,
+      "end": 42.13
+    },
+    {
+      "word": "multiplicada",
+      "start": 42.13,
+      "end": 42.85
+    },
+    {
+      "word": "per",
+      "start": 42.85,
+      "end": 43.09
+    },
+    {
+      "word": "l'estirament.",
+      "start": 43.09,
+      "end": 43.63
+    },
+    {
+      "word": "Quan",
+      "start": 43.915,
+      "end": 44.04
+    },
+    {
+      "word": "el",
+      "start": 44.04,
+      "end": 44.22
+    },
+    {
+      "word": "personatge",
+      "start": 44.22,
+      "end": 44.64
+    },
+    {
+      "word": "gira",
+      "start": 44.64,
+      "end": 44.86
+    },
+    {
+      "word": "el",
+      "start": 44.86,
+      "end": 44.92
+    },
+    {
+      "word": "cap",
+      "start": 44.92,
+      "end": 45.1
+    },
+    {
+      "word": "o",
+      "start": 45.1,
+      "end": 45.28
+    },
+    {
+      "word": "va",
+      "start": 45.28,
+      "end": 45.44
+    },
+    {
+      "word": "en",
+      "start": 45.44,
+      "end": 45.54
+    },
+    {
+      "word": "un",
+      "start": 45.54,
+      "end": 45.62
+    },
+    {
+      "word": "descapotable,",
+      "start": 45.62,
+      "end": 46.16
+    },
+    {
+      "word": "el",
+      "start": 46.32,
+      "end": 46.48
+    },
+    {
+      "word": "primer",
+      "start": 46.48,
+      "end": 46.74
+    },
+    {
+      "word": "nus",
+      "start": 46.74,
+      "end": 46.88
+    },
+    {
+      "word": "s'estira,",
+      "start": 46.88,
+      "end": 47.34
+    },
+    {
+      "word": "estira",
+      "start": 47.4,
+      "end": 47.82
+    },
+    {
+      "word": "la",
+      "start": 47.82,
+      "end": 47.9
+    },
+    {
+      "word": "molla",
+      "start": 47.9,
+      "end": 48.1
+    },
+    {
+      "word": "del",
+      "start": 48.1,
+      "end": 48.22
+    },
+    {
+      "word": "següent",
+      "start": 48.22,
+      "end": 48.56
+    },
+    {
+      "word": "i",
+      "start": 48.56,
+      "end": 48.78
+    },
+    {
+      "word": "la",
+      "start": 48.78,
+      "end": 48.86
+    },
+    {
+      "word": "tensió",
+      "start": 48.86,
+      "end": 49.2
+    },
+    {
+      "word": "viatja",
+      "start": 49.2,
+      "end": 49.56
+    },
+    {
+      "word": "de",
+      "start": 49.56,
+      "end": 49.74
+    },
+    {
+      "word": "dalt",
+      "start": 49.74,
+      "end": 49.92
+    },
+    {
+      "word": "a",
+      "start": 49.92,
+      "end": 50.02
+    },
+    {
+      "word": "baix",
+      "start": 50.02,
+      "end": 50.2
+    },
+    {
+      "word": "de",
+      "start": 50.2,
+      "end": 50.38
+    },
+    {
+      "word": "la",
+      "start": 50.38,
+      "end": 50.42
+    },
+    {
+      "word": "cabellera",
+      "start": 50.42,
+      "end": 50.8
+    },
+    {
+      "word": "creant",
+      "start": 50.8,
+      "end": 51.18
+    },
+    {
+      "word": "aquest",
+      "start": 51.18,
+      "end": 51.4
+    },
+    {
+      "word": "moviment",
+      "start": 51.4,
+      "end": 51.94
+    },
+    {
+      "word": "natural.",
+      "start": 51.94,
+      "end": 52.2
+    },
+    {
+      "word": "I",
+      "start": 52.485,
+      "end": 52.53
+    },
+    {
+      "word": "quin",
+      "start": 52.53,
+      "end": 52.69
+    },
+    {
+      "word": "és",
+      "start": 52.69,
+      "end": 52.79
+    },
+    {
+      "word": "el",
+      "start": 52.79,
+      "end": 52.91
+    },
+    {
+      "word": "desastre",
+      "start": 52.91,
+      "end": 53.35
+    },
+    {
+      "word": "si",
+      "start": 53.35,
+      "end": 53.47
+    },
+    {
+      "word": "només",
+      "start": 53.47,
+      "end": 53.65
+    },
+    {
+      "word": "poses",
+      "start": 53.65,
+      "end": 54.01
+    },
+    {
+      "word": "aquesta",
+      "start": 54.01,
+      "end": 54.19
+    },
+    {
+      "word": "fórmula?",
+      "start": 54.19,
+      "end": 54.63
+    },
+    {
+      "word": "Que",
+      "start": 54.81,
+      "end": 54.96
+    },
+    {
+      "word": "crea",
+      "start": 54.96,
+      "end": 55.46
+    },
+    {
+      "word": "un",
+      "start": 55.46,
+      "end": 55.54
+    },
+    {
+      "word": "moviment",
+      "start": 55.54,
+      "end": 55.88
+    },
+    {
+      "word": "harmònic",
+      "start": 55.88,
+      "end": 56.24
+    },
+    {
+      "word": "simple",
+      "start": 56.24,
+      "end": 56.48
+    },
+    {
+      "word": "perfecte:",
+      "start": 56.48,
+      "end": 57.22
+    },
+    {
+      "word": "com",
+      "start": 57.32,
+      "end": 57.43
+    },
+    {
+      "word": "que",
+      "start": 57.43,
+      "end": 57.53
+    },
+    {
+      "word": "l'energia",
+      "start": 57.53,
+      "end": 57.91
+    },
+    {
+      "word": "es",
+      "start": 57.91,
+      "end": 58.05
+    },
+    {
+      "word": "conserva,",
+      "start": 58.05,
+      "end": 58.57
+    },
+    {
+      "word": "després",
+      "start": 58.59,
+      "end": 58.93
+    },
+    {
+      "word": "d'un",
+      "start": 58.93,
+      "end": 59.25
+    },
+    {
+      "word": "sol",
+      "start": 59.25,
+      "end": 59.45
+    },
+    {
+      "word": "salt",
+      "start": 59.45,
+      "end": 59.81
+    },
+    {
+      "word": "el",
+      "start": 59.81,
+      "end": 60.07
+    },
+    {
+      "word": "cabell",
+      "start": 60.07,
+      "end": 60.31
+    },
+    {
+      "word": "es",
+      "start": 60.31,
+      "end": 60.45
+    },
+    {
+      "word": "quedaria",
+      "start": 60.45,
+      "end": 60.73
+    },
+    {
+      "word": "botant",
+      "start": 60.73,
+      "end": 61.17
+    },
+    {
+      "word": "amunt",
+      "start": 61.17,
+      "end": 61.61
+    },
+    {
+      "word": "i",
+      "start": 61.61,
+      "end": 61.75
+    },
+    {
+      "word": "avall",
+      "start": 61.75,
+      "end": 61.99
+    },
+    {
+      "word": "fins",
+      "start": 61.99,
+      "end": 62.25
+    },
+    {
+      "word": "a",
+      "start": 62.25,
+      "end": 62.43
+    },
+    {
+      "word": "l'infinit.",
+      "start": 62.43,
+      "end": 62.79
+    },
+    {
+      "word": "Per",
+      "start": 62.91,
+      "end": 63.0
+    },
+    {
+      "word": "evitar-ho,",
+      "start": 63.0,
+      "end": 63.28
+    },
+    {
+      "word": "la",
+      "start": 63.54,
+      "end": 63.7
+    },
+    {
+      "word": "consola",
+      "start": 63.7,
+      "end": 64.16
+    },
+    {
+      "word": "hi",
+      "start": 64.16,
+      "end": 64.38
+    },
+    {
+      "word": "afegeix",
+      "start": 64.38,
+      "end": 64.86
+    },
+    {
+      "word": "una",
+      "start": 64.86,
+      "end": 65.1
+    },
+    {
+      "word": "força",
+      "start": 65.1,
+      "end": 65.46
+    },
+    {
+      "word": "d'amortiment",
+      "start": 65.46,
+      "end": 66.04
+    },
+    {
+      "word": "o",
+      "start": 66.04,
+      "end": 66.2
+    },
+    {
+      "word": "fregament",
+      "start": 66.2,
+      "end": 66.54
+    },
+    {
+      "word": "proporcional",
+      "start": 66.54,
+      "end": 67.16
+    },
+    {
+      "word": "a",
+      "start": 67.16,
+      "end": 67.44
+    },
+    {
+      "word": "la",
+      "start": 67.44,
+      "end": 67.52
+    },
+    {
+      "word": "velocitat,",
+      "start": 67.52,
+      "end": 68.02
+    },
+    {
+      "word": "de",
+      "start": 68.175,
+      "end": 68.29
+    },
+    {
+      "word": "manera",
+      "start": 68.29,
+      "end": 68.43
+    },
+    {
+      "word": "que",
+      "start": 68.43,
+      "end": 68.67
+    },
+    {
+      "word": "l'equació",
+      "start": 68.67,
+      "end": 69.13
+    },
+    {
+      "word": "completa",
+      "start": 69.13,
+      "end": 69.43
+    },
+    {
+      "word": "va",
+      "start": 69.43,
+      "end": 69.94
+    },
+    {
+      "word": "dissipant",
+      "start": 69.94,
+      "end": 70.36
+    },
+    {
+      "word": "l'energia",
+      "start": 70.36,
+      "end": 70.72
+    },
+    {
+      "word": "fins",
+      "start": 70.72,
+      "end": 70.98
+    },
+    {
+      "word": "que",
+      "start": 70.98,
+      "end": 71.16
+    },
+    {
+      "word": "el",
+      "start": 71.16,
+      "end": 71.28
+    },
+    {
+      "word": "cabell",
+      "start": 71.28,
+      "end": 71.58
+    },
+    {
+      "word": "s'atura",
+      "start": 71.58,
+      "end": 71.9
+    },
+    {
+      "word": "suaument",
+      "start": 71.9,
+      "end": 72.32
+    },
+    {
+      "word": "sobre",
+      "start": 72.32,
+      "end": 72.78
+    },
+    {
+      "word": "les",
+      "start": 72.78,
+      "end": 73.0
+    },
+    {
+      "word": "espatlles.",
+      "start": 73.0,
+      "end": 73.42
+    },
+    {
+      "word": "Ara",
+      "start": 73.42,
+      "end": 73.67
+    },
+    {
+      "word": "bé,",
+      "start": 73.67,
+      "end": 73.89
+    },
+    {
+      "word": "si",
+      "start": 73.97,
+      "end": 74.13
+    },
+    {
+      "word": "això",
+      "start": 74.13,
+      "end": 74.35
+    },
+    {
+      "word": "et",
+      "start": 74.35,
+      "end": 74.43
+    },
+    {
+      "word": "sembla",
+      "start": 74.43,
+      "end": 74.77
+    },
+    {
+      "word": "càlcul",
+      "start": 75.19,
+      "end": 75.43
+    },
+    {
+      "word": "pur,",
+      "start": 75.43,
+      "end": 75.57
+    },
+    {
+      "word": "no",
+      "start": 75.71,
+      "end": 76.01
+    },
+    {
+      "word": "t'imagines",
+      "start": 76.01,
+      "end": 76.55
+    },
+    {
+      "word": "la",
+      "start": 76.55,
+      "end": 76.69
+    },
+    {
+      "word": "fórmula",
+      "start": 76.69,
+      "end": 77.13
+    },
+    {
+      "word": "de",
+      "start": 77.13,
+      "end": 77.21
+    },
+    {
+      "word": "Matemàtiques",
+      "start": 77.21,
+      "end": 77.65
+    },
+    {
+      "word": "de",
+      "start": 77.65,
+      "end": 77.83
+    },
+    {
+      "word": "Selectivitat",
+      "start": 77.83,
+      "end": 78.33
+    },
+    {
+      "word": "que",
+      "start": 78.33,
+      "end": 78.51
+    },
+    {
+      "word": "fa",
+      "start": 78.51,
+      "end": 78.65
+    },
+    {
+      "word": "servir",
+      "start": 78.65,
+      "end": 78.93
+    },
+    {
+      "word": "la",
+      "start": 78.93,
+      "end": 79.15
+    },
+    {
+      "word": "policia",
+      "start": 79.15,
+      "end": 79.57
+    },
+    {
+      "word": "del",
+      "start": 79.57,
+      "end": 79.65
+    },
+    {
+      "word": "joc",
+      "start": 79.65,
+      "end": 79.89
+    },
+    {
+      "word": "per",
+      "start": 79.89,
+      "end": 79.99
+    },
+    {
+      "word": "saber",
+      "start": 79.99,
+      "end": 80.25
+    },
+    {
+      "word": "si",
+      "start": 80.25,
+      "end": 80.57
+    },
+    {
+      "word": "t'ha",
+      "start": 80.57,
+      "end": 80.77
+    },
+    {
+      "word": "vist",
+      "start": 80.77,
+      "end": 80.93
+    },
+    {
+      "word": "o",
+      "start": 80.93,
+      "end": 81.13
+    },
+    {
+      "word": "si",
+      "start": 81.13,
+      "end": 81.25
+    },
+    {
+      "word": "estàs",
+      "start": 81.25,
+      "end": 81.57
+    },
+    {
+      "word": "amagat",
+      "start": 81.57,
+      "end": 81.87
+    },
+    {
+      "word": "darrere",
+      "start": 81.87,
+      "end": 82.05
+    },
+    {
+      "word": "seu.",
+      "start": 82.05,
+      "end": 82.25
+    },
+    {
+      "word": "Però",
+      "start": 82.43,
+      "end": 82.48
+    },
+    {
+      "word": "això",
+      "start": 82.48,
+      "end": 82.66
+    },
+    {
+      "word": "ho",
+      "start": 82.78,
+      "end": 83.0
+    },
+    {
+      "word": "veurem",
+      "start": 83.0,
+      "end": 83.36
+    },
+    {
+      "word": "a",
+      "start": 83.36,
+      "end": 83.39
+    },
+    {
+      "word": "la",
+      "start": 83.39,
+      "end": 83.42
+    },
+    {
+      "word": "part",
+      "start": 83.42,
+      "end": 83.6
+    },
+    {
+      "word": "4.",
+      "start": 83.6,
+      "end": 83.86
+    },
+    {
+      "word": "Segueix-me",
+      "start": 84.135,
+      "end": 84.42
+    },
+    {
+      "word": "per",
+      "start": 84.46,
+      "end": 84.68
+    },
+    {
+      "word": "no",
+      "start": 84.68,
+      "end": 84.9
+    },
+    {
+      "word": "perdre-t'ho,",
+      "start": 85.18,
+      "end": 85.38
+    },
+    {
+      "word": "perquè",
+      "start": 85.44,
+      "end": 85.68
+    },
+    {
+      "word": "ara",
+      "start": 85.68,
+      "end": 85.9
+    },
+    {
+      "word": "ja",
+      "start": 85.9,
+      "end": 86.04
+    },
+    {
+      "word": "saps",
+      "start": 86.04,
+      "end": 86.36
+    },
+    {
+      "word": "per",
+      "start": 86.36,
+      "end": 86.54
+    },
+    {
+      "word": "què...",
+      "start": 86.54,
+      "end": 86.72
+    }
+  ]
+}

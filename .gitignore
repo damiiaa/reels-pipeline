@@ -1,0 +1,11 @@
+node_modules/
+out/
+.DS_Store
+*.log
+.env
+.env.*
+dist/
+build/
+.remotion/
+__pycache__/
+*.pyc
