@@ -1,0 +1,264 @@
+{
+  "video": "/home/antigravity/damiiaa/reels-pipeline/out/Reel-GTA6CabellPart3-sense-musica.mp4",
+  "duration": 87.017,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "audio": true,
+  "storyboard": "/home/antigravity/damiiaa/reels-pipeline/guions/storyboard.json",
+  "keywordCues": [
+    {
+      "keyword": "tiroteig",
+      "scene": "p1",
+      "time": 3.64
+    },
+    {
+      "keyword": "mou",
+      "scene": "p1",
+      "time": 4.9
+    },
+    {
+      "keyword": "cabell",
+      "scene": "p1",
+      "time": 5.56
+    },
+    {
+      "keyword": "secret",
+      "scene": "p2",
+      "time": 6.5
+    },
+    {
+      "keyword": "fórmula",
+      "scene": "p2",
+      "time": 7.26
+    },
+    {
+      "keyword": "Batxillerat",
+      "scene": "p2",
+      "time": 9.5
+    },
+    {
+      "keyword": "gravada",
+      "scene": "p3",
+      "time": 12.25
+    },
+    {
+      "keyword": "consola",
+      "scene": "p3",
+      "time": 13.21
+    },
+    {
+      "keyword": "molles",
+      "scene": "p3",
+      "time": 15.99
+    },
+    {
+      "keyword": "fórmula",
+      "scene": "p4",
+      "time": 7.26
+    },
+    {
+      "keyword": "desastre",
+      "scene": "p4",
+      "time": 8.8
+    },
+    {
+      "keyword": "Playmobil",
+      "scene": "p5",
+      "time": 26.33
+    },
+    {
+      "keyword": "100.000",
+      "scene": "p5",
+      "time": 28.12
+    },
+    {
+      "keyword": "impossible",
+      "scene": "p5",
+      "time": 6.2
+    },
+    {
+      "keyword": "divideix",
+      "scene": "p6",
+      "time": 31.48
+    },
+    {
+      "keyword": "molles",
+      "scene": "p6",
+      "time": 15.99
+    },
+    {
+      "keyword": "Hooke",
+      "scene": "p6",
+      "time": 37.16
+    },
+    {
+      "keyword": "força",
+      "scene": "p7",
+      "time": 39.47
+    },
+    {
+      "keyword": "rigidesa",
+      "scene": "p7",
+      "time": 25.2
+    },
+    {
+      "keyword": "estirament",
+      "scene": "p7",
+      "time": 3.22
+    },
+    {
+      "keyword": "descapotable",
+      "scene": "p8",
+      "time": 8.8
+    },
+    {
+      "keyword": "nus",
+      "scene": "p8",
+      "time": 46.74
+    },
+    {
+      "keyword": "viatja",
+      "scene": "p8",
+      "time": 49.2
+    },
+    {
+      "keyword": "desastre",
+      "scene": "p9",
+      "time": 8.8
+    },
+    {
+      "keyword": "harmònic",
+      "scene": "p9",
+      "time": 11.59
+    },
+    {
+      "keyword": "conserva",
+      "scene": "p10",
+      "time": 58.05
+    },
+    {
+      "keyword": "botant",
+      "scene": "p10",
+      "time": 60.73
+    },
+    {
+      "keyword": "infinit",
+      "scene": "p10",
+      "time": 6.2
+    },
+    {
+      "keyword": "consola",
+      "scene": "p11",
+      "time": 13.21
+    },
+    {
+      "keyword": "amortiment",
+      "scene": "p11",
+      "time": 19.9
+    },
+    {
+      "keyword": "velocitat",
+      "scene": "p11",
+      "time": 67.52
+    },
+    {
+      "keyword": "equació",
+      "scene": "p12",
+      "time": null
+    },
+    {
+      "keyword": "dissipant",
+      "scene": "p12",
+      "time": 69.94
+    },
+    {
+      "keyword": "espatlles",
+      "scene": "p12",
+      "time": 3.22
+    },
+    {
+      "keyword": "Selectivitat",
+      "scene": "p13",
+      "time": 77.83
+    },
+    {
+      "keyword": "policia",
+      "scene": "p13",
+      "time": 79.15
+    },
+    {
+      "keyword": "amagat",
+      "scene": "p13",
+      "time": 19.9
+    },
+    {
+      "keyword": "4",
+      "scene": "p14",
+      "time": 83.6
+    },
+    {
+      "keyword": "Segueix-me",
+      "scene": "p14",
+      "time": 84.135
+    },
+    {
+      "keyword": "saps",
+      "scene": "p15",
+      "time": 86.04
+    }
+  ],
+  "stills": [],
+  "checks": [
+    {
+      "name": "resolución",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "fps",
+      "ok": true,
+      "detail": "60.000 fps"
+    },
+    {
+      "name": "duración vs. última palabra",
+      "ok": true,
+      "detail": "87.02s vs 86.72s (+0.30s)"
+    },
+    {
+      "name": "negres reals",
+      "ok": true,
+      "detail": "cap"
+    },
+    {
+      "name": "silenci",
+      "ok": true,
+      "detail": "cap"
+    },
+    {
+      "name": "loudness",
+      "ok": true,
+      "detail": "-14.1 LUFS (objetivo -14)"
+    },
+    {
+      "name": "SFX",
+      "ok": true,
+      "detail": "5/5 presentes"
+    },
+    {
+      "name": "claves SFX vs. voz",
+      "ok": false,
+      "detail": "no encontradas en la voz: equació (p12)"
+    },
+    {
+      "name": "picos SFX vs. voz",
+      "ok": false,
+      "detail": "22 SFX saltan > 6 dB: tiroteig (p1) @ 3.64s: +27.6 dB; cabell (p1) @ 5.56s: +14.9 dB; fórmula (p2) @ 7.26s: +21.6 dB; Batxillerat (p2) @ 9.50s: +9.4 dB; consola (p3) @ 13.21s: +7.3 dB; molles (p3) @ 15.99s: +22.0 dB; fórmula (p4) @ 7.26s: +21.6 dB; desastre (p4) @ 8.80s: +22.7 dB; Playmobil (p5) @ 26.33s: +23.4 dB; divideix (p6) @ 31.48s: +9.4 dB; molles (p6) @ 15.99s: +22.0 dB; Hooke (p6) @ 37.16s: +7.1 dB; força (p7) @ 39.47s: +33.6 dB; descapotable (p8) @ 8.80s: +22.7 dB; viatja (p8) @ 49.20s: +10.5 dB; desastre (p9) @ 8.80s: +22.7 dB; consola (p11) @ 13.21s: +7.3 dB; amortiment (p11) @ 19.90s: +20.0 dB; dissipant (p12) @ 69.94s: +11.2 dB; amagat (p13) @ 19.90s: +20.0 dB; 4 (p14) @ 83.60s: +25.5 dB; saps (p15) @ 86.04s: +6.4 dB"
+    }
+  ],
+  "warnings": [
+    "claves SFX vs. voz: no encontradas en la voz: equació (p12)",
+    "picos SFX vs. voz: 22 SFX saltan > 6 dB: tiroteig (p1) @ 3.64s: +27.6 dB; cabell (p1) @ 5.56s: +14.9 dB; fórmula (p2) @ 7.26s: +21.6 dB; Batxillerat (p2) @ 9.50s: +9.4 dB; consola (p3) @ 13.21s: +7.3 dB; molles (p3) @ 15.99s: +22.0 dB; fórmula (p4) @ 7.26s: +21.6 dB; desastre (p4) @ 8.80s: +22.7 dB; Playmobil (p5) @ 26.33s: +23.4 dB; divideix (p6) @ 31.48s: +9.4 dB; molles (p6) @ 15.99s: +22.0 dB; Hooke (p6) @ 37.16s: +7.1 dB; força (p7) @ 39.47s: +33.6 dB; descapotable (p8) @ 8.80s: +22.7 dB; viatja (p8) @ 49.20s: +10.5 dB; desastre (p9) @ 8.80s: +22.7 dB; consola (p11) @ 13.21s: +7.3 dB; amortiment (p11) @ 19.90s: +20.0 dB; dissipant (p12) @ 69.94s: +11.2 dB; amagat (p13) @ 19.90s: +20.0 dB; 4 (p14) @ 83.60s: +25.5 dB; saps (p15) @ 86.04s: +6.4 dB"
+  ],
+  "errors": []
+}
