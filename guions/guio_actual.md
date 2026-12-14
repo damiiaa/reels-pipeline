@@ -45,40 +45,40 @@
 
 ### P2 · 6,15–10,04
 - **VEU:** "I el secret és la fórmula més famosa de Física de Batxillerat."
-- **[VISUAL]:** Pantalla completa amb `clip_hair_prison_lucia.mp4` (`startFromS: 0.25`, `clipEndS: 3.30`, `objectPosition: "48% 34%"`, `scale: 1.12`) on la Lucia es gira a contrallum davant la finestra i es veuen centenars de cabells individuals brillant al sol. Damunt de la seva cua s'il·luminen línies vectorials de força cian `#00F5D4`, i a *"fórmula"* / *"Batxillerat"* entra des de baix el prop `examen` (`PAU · FÍSICA 2n BATXILLERAT`) amb la targeta brillant `LA FÓRMULA MÉS FAMOSA DE BATXILLERAT`.
+- **[VISUAL]:** Pantalla completa amb `clip_hair_prison_lucia.mp4` (`startFromS: 1.20`, `clipEndS: 3.40`, `fx: 0.35`, `fy: 0.38`, `zoom: 1.12`) on la Lucia es gira a contrallum davant la finestra i es veuen centenars de cabells individuals brillant al sol, **totalment net sense fils ni molles sobreposades**. A *"fórmula"* / *"Batxillerat"* entra des de baix el prop `examen` (`PAU · FÍSICA 2n BATXILLERAT`) amb l'etiqueta `FÍSICA DE BATXILLERAT`.
 - **[SFX]:** `pop.wav` a *secret*, `click.wav` a *fórmula*, `impact.wav` a *Batxillerat*
 
 ### P3 · 10,04–17,08
 - **VEU:** "El més fort és que aquí no hi ha cap animació gravada: per la teva consola, aquesta cabellera són milers de molles invisibles."
-- **[VISUAL]:** Doble fase sobre `gameplay_hair_salon_lucia.mp4` a pantalla completa (`objectPosition: "50% 34%"`, `scale: 1.15`):
-  1) **`10,04–12,72 s` (*"El més fort és que aquí no hi ha cap animació gravada"*):** tram `startFromS: 0.80` → `clipEndS: 3.80` (la Lucia amb cabellera llarga solta movent el cap a la perruqueria) amb un panell HUD superior que mostra una barra de *timeline* d'animació tradicional buida i ratllada en vermell (`✕ ANIMACIÓ GRAVADA: 0 FRAMES`).
-  2) **`12,72–17,08 s` (*"per la teva consola, aquesta cabellera són milers de molles invisibles."*):** tram `startFromS: 9.00` → `clipEndS: 13.10` (la Lucia gira el cap amb semirecollit ondulat). Una línia d'escàner làser vertical travessa la seva cabellera d'esquerra a dreta i **sobreescriu damunt dels seus flocs de cabell reals una xarxa de 12 cadenes de molles helicoïdals en ziga-zaga (`evolvePath` `#00F5D4` i `#8B5CF6`) amb nodes de massa lluminosos** que s'estiren i es contrauen seguint el cap de la Lucia, mentre a baix apareix el prop `consola` calculant `100.000 MOLLES INVISIBLES`.
+- **[VISUAL]:** Doble fase sobre `gameplay_hair_salon_lucia.mp4` a pantalla completa:
+  1) **`10,04–12,72 s` (*"El més fort és que aquí no hi ha cap animació gravada"*):** tram `startFromS: 8.80` → `clipEndS: 11.60` (la Lucia gira el cap amb semirecollit ondulat `WAVY TOPKNOT`) amb un panell HUD que mostra una barra de *timeline* d'animació tradicional buida i ratllada en vermell (`✕ ANIMACIÓ PRE-GRAVADA: 0 FRAMES`).
+  2) **`12,72–17,08 s` (*"per la teva consola, aquesta cabellera són milers de molles invisibles."*):** tram `startFromS: 1.55` → `clipEndS: 3.85` (`fx: 0.55`, `fy: 0.38`, `zoom: 1.18`, Lucia amb cabellera llarga solta). Una línia d'escàner làser vertical travessa la seva cabellera i **il·lumina 5 cadenes de molles corbades (`#00F5D4`, `#8B5CF6`, `#F59E0B`) alineades estrictament damunt dels seus flocs solts reals** (deixant la cara neta), mentre a baix apareix el prop `consola` i l'etiqueta `100.000 MOLLES INVISIBLES`.
 - **[SFX]:** `alert.wav` a *gravada*, `keyboard.wav` a *consola*, `pop.wav` a *molles*
 
 ### P4 · 17,08–23,55
 - **VEU:** "Però si només hi apliquessis la fórmula de la molla tal com la fem a classe, passaria un desastre amb el cabell que t'explic al final."
-- **[VISUAL]:** Escena `StoryScene` (`look: "story"`, escenari `classroom` a pantalla completa). A la part superior de la pissarra, finestra HUD gegant amb `clip_hair_mud_girl.mp4` (`startFromS: 0.10`, `clipEndS: 2.15`, `objectPosition: "50% 34%"`) on les dues cues de la noia reboten amb molles vermelles `#FF3B5C` sobreposades que s'estiren fora de control i el rètol parpellejant `⚠️ DESASTRE FÍSIC AMB EL CABELL`. A sota, personatge `estudiant` (`framing: "full"`, `expressions: ["surprised", "confused", "shocked"]`, `states: ["think", "point"]`, rol `alumne`) amb els props `examen` i `whiteboard`, assenyalant la pissarra amb l'etiqueta `EL DESASTRE → T'HO EXPLIC AL FINAL`.
+- **[VISUAL]:** Escena `StoryScene` (`look: "story"`, escenari `classroom` a pantalla completa). A la part superior de la pissarra, finestra HUD gegant amb `clip_hair_mud_girl.mp4` (`startFromS: 0.10`, `clipEndS: 2.15`, `objectPosition: "50% 34%"`) on les dues cues de la noia reboten amb molles vermelles `#FF3B5C` sobreposades que s'estiren fora de control i el rètol parpellejant `⚠️ DESASTRE AMB EL CABELL · T'HO EXPLIC AL FINAL`. A sota, personatge `estudiant` (`framing: "full"`, `expressions: ["surprised", "confused", "shocked"]`, `states: ["think", "point"]`, rol `alumne`) amb els props `examen` i `whiteboard`.
 - **[SFX]:** `click.wav` a *fórmula*, `alert.wav` a *desastre*
 
 ---
 
-## BLOC 2: CASC DE PLAYMOBIL VS. CADENA DE MOLLES I LLEI DE HOOKE [P5 - P8 · 00:23,55 - 00:52,44]
+## BLOC 2: PLAYMOBIL REAL VS. CADENA DE MOLLES I LLEI DE HOOKE [P5 - P8 · 00:23,55 - 00:52,44]
 
 ### P5 · 23,55–30,13
 - **VEU:** "Als jocs antics, el cabell era un bloc rígid com un casc de Playmobil perquè animar 100.000 pèls a mà és impossible."
-- **[VISUAL]:** Doble tall comparatiu amb zoom directe al cap dels personatges clàssics:
-  1) **`23,55–26,72 s` (*"Als jocs antics, el cabell era un bloc rígid com un casc de Playmobil"*):** `clip_old_gta_vice_city_2002_water.mp4` (`startFromS: 1.00`, `clipEndS: 3.80`, `objectPosition: "50% 30%"`, `scale: 1.65`, enquadrament tancat al cap d'en Tommy Vercetti corrent). Damunt del seu cabell poligonal estàtic baixa i s'encaixa amb so de plàstic un **casc de Playmobil rígid d'una sola peça (`1 BLOC RÍGID · 0 MOLLES`)** dibuixat en SVG vectorial àmbar `#F59E0B` que no es deforma gens encara que el personatge corri.
-  2) **`26,72–30,13 s` (*"perquè animar 100.000 pèls a mà és impossible."*):** a l'esquerra es manté el cap rígid de `clip_old_gta_san_andreas_2004_water.mp4` (`startFromS: 1.00`, `clipEndS: 4.00`, `objectPosition: "50% 28%"`, `scale: 1.60`) i a la dreta un comptador `Odometer` es dispara fins a `100.000 PÈLS` mentre el prop `consola` treu fum i espurnes (`fire`) sota el segell vermell `ANIMAR A MÀ = IMPOSSIBLE`.
+- **[VISUAL]:** Comparativa directa amb primers plans reals de cabell als GTA clàssics (sense clips d'aigua ni cascs dibuixats al damunt):
+  1) **`23,55–26,72 s` (*"Als jocs antics, el cabell era un bloc rígid com un casc de Playmobil"*):** comença amb `old_gta_vc_mercedes.jpg` (`23,55–25,05 s`, primer pla animat Ken Burns del cabell poligonal massís de Mercedes Cortez a GTA Vice City 2002) i talla a `old_gta_vc_tommy.jpg` (`25,05–26,72 s`, primer pla de Tommy Vercetti amb el seu bloc de cabell rígid). Just quan la veu diu *"Playmobil"* (`25,85–26,72 s`), apareix al costat dret un **ninot `playmobil_real.png` real retallat** amb el targetó `PLAYMOBIL` sense tapar el personatge del joc, sota l'etiqueta `GTA VICE CITY (2002) · CABELL EN 1 SOL BLOC` (`0 MOLLES · 100% RÍGID`).
+  2) **`26,72–30,13 s` (*"perquè animar 100.000 pèls a mà és impossible."*):** primer pla de `old_gta_3_claude.jpg` (Claude a GTA III 2001) amb el comptador `Odometer` disparat fins a `100.000 pèls` (`✕ ANIMAR-LOS A MÀ ÉS IMPOSSIBLE`) i el prop `consola` en flames (`fire`) netament per sota de la targeta.
 - **[SFX]:** `pop.wav` a *Playmobil*, `click.wav` a *100.000*, `alert.wav` a *impossible*
 
 ### P6 · 30,13–38,35
 - **VEU:** "Per tant, el motor de GTA 6 divideix cada floc de cabell en desenes de petits segments units per molles i aplica la llei de Hooke en temps real."
-- **[VISUAL]:** Pantalla completa amb `gameplay_hair_salon_lucia.mp4` (`startFromS: 12.30`, `clipEndS: 16.90`, `objectPosition: "50% 34%"`, `scale: 1.16`, on la Lucia porta la cua alta `WAVY PONYTAIL` i gira el cap a esquerra i dreta fent oscil·lar la cua). **Sobreposat directament damunt de la cua de la Lucia** i ampliat al lateral dret en una lupa vectorial neó (`MathScene` HUD), un floc de cabell es divideix progressivament amb `evolvePath` en **$N = 8$ petits segments rígids units per 7 molles helicoïdals (`#00F5D4` i `#8B5CF6`) i 8 nodes de massa ($m_1 \dots m_8$)**. A *"llei de Hooke en temps real"* s'encén la insígnia `MOTOR RAGE · LLEI DE HOOKE (60 FPS)` i `CabraExplica` (`rol: "explica"`, gestos `point`, `explain`) assenyala els segments de la cua.
+- **[VISUAL]:** Pantalla completa amb `gameplay_hair_salon_lucia.mp4` (`startFromS: 1.55`, `clipEndS: 3.85`, `fx: 0.50`, `fy: 0.34`, `zoom: 1.14`, on la Lucia porta la **cabellera llarga solta i ondulada**, sense cabells recollits!). **Sobreposat directament seguint la caiguda corba natural dels flocs solts de l'esquerra**, s'il·luminen amb glow neó 3 cadenes paral·leles de molles corbades (`#00F5D4` i `#8B5CF6`) recorregudes per un pols de llum d'arrel a punta, mentre a sota una lupa d'enginyeria amplia el floc protagonista en $N = 7$ segments (`m1..m6`) i `CabraExplica` (`rol: "explica"`, gestos `point`, `explain`) assenyala els segments.
 - **[SFX]:** `swipe.wav` a *divideix*, `pop.wav` a *molles*, `impact.wav` a *Hooke*
 
 ### P7 · 38,35–43,87
 - **VEU:** "Segons la llei de Hooke, la força elàstica és igual a menys la constant de rigidesa multiplicada per l'estirament."
-- **[VISUAL]:** Escena `MathScene` (`look: "math"`, fons tècnic `#07090E` amb `clip_hair_rooftop_clean.mp4` enfosquit al `20%` d'opacitat de fons per mantenir la referència visual del cabell) + `CabraExplica` (`rol: "explica"`, gestos `chalk`, `explain`, `point`). Al centre es construeix peça a peça en KaTeX gegant la fórmula de la **Llei de Hooke** sincronitzada amb la veu:
+- **[VISUAL]:** Escena `MathScene` (`look: "math"`, fons tècnic `#07090E` amb `clip_hair_rooftop_clean.mp4` enfosquit al `22%` d'opacitat de fons per mantenir la referència visual del cabell) + `CabraExplica` (`rol: "explica"`, gestos `chalk`, `explain`, `point`). Al centre es construeix peça a peça en KaTeX gegant la fórmula de la **Llei de Hooke** sincronitzada amb la veu:
   $$F_e = -k \cdot \Delta x$$
   - A *"força elàstica"* (`39,47 s`): s'encén $F_e$ en cian `#00F5D4` i apareix el vector força restauradora apuntant cap amunt.
   - A *"menys la constant de rigidesa"* (`41,63 s`): s'encén $-k$ en àmbar `#F59E0B` amb l'etiqueta `k = rigidesa de la molla (signe − = força restauradora)`.
@@ -88,11 +88,8 @@
 ### P8 · 43,87–52,44
 - **VEU:** "Quan el personatge gira el cap o va en un descapotable, el primer nus s'estira, estira la molla del següent i la tensió viatja de dalt a baix de la cabellera creant aquest moviment natural."
 - **[VISUAL]:** Sincronització exacta amb les dues accions que diu la veu + simulació de cadena de molles sobreposada damunt del vídeo:
-  1) **`43,87–45,20 s` (*"Quan el personatge gira el cap"*):** es mostra `gameplay_hair_salon_lucia.mp4` (`startFromS: 14.20`, `clipEndS: 16.50`, `objectPosition: "50% 34%"`, `scale: 1.16`, l'instant exacte en què la Lucia gira el cap de perfil cap a càmera i la cua reacciona amb retard).
-  2) **`45,20–52,44 s` (*"o va en un descapotable, el primer nus s'estira, estira la molla del següent i la tensió viatja de dalt a baix de la cabellera creant aquest moviment natural."*):** tall exacte a `clip_hair_convertible_wind.mp4` (`startFromS: 0.00`, `clipEndS: 2.20`, reproduït a `0.70x` en bucle continu sense talls, `objectPosition: "38% 36%"`, `scale: 1.18`, on la noia del vestit verd va dreta al descapotable vermell i la seva cua rossa oneja al vent). **Damunt mateix de la seva cua rossa en moviment** es superposa la cadena de 6 nusos (`Nus 1` a l'arrel del cap → `Nus 6` a la punta del cabell) units per 5 molles neó:
-     - A *"el primer nus s'estira"* (`46,74 s`), el `Nus 1` brilla en àmbar `#F59E0B` i estira la `Molla 1`.
-     - A *"estira la molla del següent"* (`48,10 s`), la tracció passa a la `Molla 2` i `Molla 3`.
-     - A *"i la tensió viatja de dalt a baix de la cabellera"* (`49,20 s`), un pols lluminós (`getPointAtLength` + `<Trail lagInFrames={0.2} layers={5} trailOpacity={0.45}>`) recorre tota la cadena des del `Nus 1` fins al `Nus 6` reproduint l'ona exacta que fa el cabell al descapotable.
+  1) **`43,87–45,20 s` (*"Quan el personatge gira el cap"*):** es mostra `gameplay_hair_salon_lucia.mp4` (`startFromS: 0.30`, `clipEndS: 1.70`, `fx: 0.50`, `fy: 0.36`, `zoom: 1.14`, gir de cap de la Lucia amb la cabellera solta movent-se).
+  2) **`45,20–52,44 s` (*"o va en un descapotable, el primer nus s'estira, estira la molla del següent i la tensió viatja de dalt a baix de la cabellera creant aquest moviment natural."*):** tall exacte a `clip_hair_convertible_wind.mp4` (`startFromS: 0.00`, `clipEndS: 2.18`, `fx: 0.28`, `fy: 0.36`, `zoom: 1.18`, on la noia del vestit verd va dreta al descapotable vermell i la seva cua rossa oneja al vent). **Damunt mateix de la seva cua rossa en moviment** es superposa la cadena de 6 nusos (`1` a l'`ARREL` → `6` a la `PUNTA`) units per 5 molles neó i recorreguda per un pols lluminós amb `<Trail>`.
 - **[SFX]:** `whoosh.wav` a *descapotable*, `pop.wav` a *nus*, `swipe.wav` a *viatja*
 
 ---
@@ -125,8 +122,8 @@
 - **[VISUAL]:** Sincronització exacta en dues meitats encadenades:
   1) **`68,13–70,72 s` (*"de manera que l'equació completa va dissipant l'energia"*):** al panell superior brilla l'**equació completa de l'oscil·lador harmònic esmorteït**:
      $$F_{\text{total}} = -k \cdot \Delta x - b \cdot v$$
-     mentre `evolvePath` dibuixa en verd/cian `#00F5D4` la corba esmorteïda $x(t) = A e^{-\gamma t}\cos(\omega t)$ tancada dins les dues línies punteguides de l'envolupant exponencial $\pm A e^{-\gamma t}$, i la barra d'energia baixa de `100%` a `0%` (`ENERGIA DISSIPADA`).
-  2) **`70,72–73,37 s` (*"fins que el cabell s'atura suaument sobre les espatlles."*):** en el marc principal es mostra en gran `clip_hair_rooftop_clean.mp4` (`startFromS: 0.85`, `clipEndS: 2.35`, `objectPosition: "50% 36%"`, `scale: 1.15`) **exactament en l'instant en què la cabellera rossa de la noia del terrat acaba el gir, frena la seva oscil·lació i reposa suaument sobre les seves espatlles**, amb les molles vectorials sobreposades passant de vermell/àmbar (tensió) a cian suau en repòs ($\Delta x \to 0, v \to 0$).
+     mentre `evolvePath` dibuixa en verd/cian `#00F5D4` la corba esmorteïda $x(t) = A e^{-\gamma t}\cos(\omega t)$ tancada dins les dues línies punteguides de l'envolupant exponencial $\pm A e^{-\gamma t}$.
+  2) **`70,72–73,37 s` (*"fins que el cabell s'atura suaument sobre les espatlles."*):** s'amaga la targeta superior per mostrar en gran `clip_hair_rooftop_clean.mp4` (`startFromS: 0.85`, `clipEndS: 2.35`, `fx: 0.50`, `fy: 0.36`) **exactament en l'instant en què la cabellera rossa de la noia del terrat acaba el gir, frena la seva oscil·lació i reposa suaument sobre les seves espatlles**, amb dues corbes verdes suaus seguint els flocs sobre les espatlles i l'etiqueta `✓ S'ATURA SUAUMENT SOBRE LES ESPATLLES`.
 - **[SFX]:** `click.wav` a *equació*, `whoosh.wav` a *dissipant*, `pop.wav` a *espatlles*
 
 ---
@@ -135,9 +132,9 @@
 
 ### P13 · 73,37–82,38
 - **VEU:** "Ara bé, si això et sembla càlcul pur, no t'imagines la fórmula de Matemàtiques de Selectivitat que fa servir la policia del joc per saber si t'ha vist o si estàs amagat darrere seu."
-- **[VISUAL]:** Doble tall de gameplay policial sincronitzat amb les dues situacions que descriu la veu + vectors sobreposats:
-  1) **`73,37–80,93 s` (*"Ara bé, si això et sembla càlcul pur, no t'imagines la fórmula de Matemàtiques de Selectivitat que fa servir la policia del joc per saber si t'ha vist"*):** pantalla completa amb `gameplay_police_on_foot_sight.mp4` (`startFromS: 0.00`, `clipEndS: 5.30`, `objectPosition: "50% 45%"`, on el protagonista corre a peu davant dels cotxes patrulla i els policies el tenen a la vista). Damunt del policia i del jugador es dibuixen en temps real dos vectors neó: el vector mirada del policia $\vec{v}$ i el vector posició cap al jugador $\vec{u}$ amb un **con de visió vermell (`T'HA VIST · u · v > 0`)**, la fórmula KaTeX $\vec{u}\cdot\vec{v} = |\vec{u}||\vec{v}|\cos\alpha$ i el prop `examen` (`MATEMÀTIQUES II · SELECTIVITAT`).
-  2) **`80,93–82,38 s` (*"o si estàs amagat darrere seu."*):** tall directe a `gameplay_police_behind_wall.mp4` (`startFromS: 5.50`, `clipEndS: 9.50`, `objectPosition: "50% 48%"`, on el cotxe policial xoca/queda separat per l'estructura i el mur de l'esquerra) amb el vector de visió canviant a verd/cian (`AMAGAT DARRERE SEU · u · v < 0 / MUR INTERPOSAT`).
+- **[VISUAL]:** Doble tall de gameplay policial d'intriga **sense fer spoiler de cap fórmula matemàtica ni producte vectorial/escalar**:
+  1) **`73,37–80,93 s` (*"Ara bé, si això et sembla càlcul pur, no t'imagines la fórmula de Matemàtiques de Selectivitat que fa servir la policia del joc per saber si t'ha vist"*):** pantalla completa amb `gameplay_police_on_foot_sight.mp4` (`startFromS: 0.00`, `clipEndS: 7.56`, `fx: 0.48`, `fy: 0.46`) amb con de visió radar vermell des del policia (`🚔 POLICIA`) cap al protagonista (`👁️ T'HA VIST?!`) i a baix una targeta misteriosa bloquejada `MATEMÀTIQUES DE SELECTIVITAT · PART 4` → **`🔒 FÓRMULA SECRETA · ???`**.
+  2) **`80,93–82,38 s` (*"o si estàs amagat darrere seu."*):** tall directe a `gameplay_police_behind_wall.mp4` (`startFromS: 5.50`, `clipEndS: 7.50`, `fx: 0.46`, `fy: 0.48`) amb l'etiqueta `🛡️ VISIÓ BLOQUEJADA` i `🔒 AMAGAT DARRERE SEU · COM HO SAP?`.
 - **[SFX]:** `pop.wav` a *Selectivitat*, `alert.wav` a *policia*, `whoosh.wav` a *amagat*
 
 ### P14 · 82,38–85,39

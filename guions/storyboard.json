@@ -44,10 +44,10 @@
         "examen"
       ],
       "visuals": [
-        "clip-hair-prison-lucia-0.25s-to-3.30s-backlit-strands",
-        "pau-fisica-batxillerat-hooke-badge"
+        "clip-hair-prison-lucia-1.2s-to-3.4s-backlit-strands-clean",
+        "pau-fisica-batxillerat-badge"
       ],
-      "details": "clip_hair_prison_lucia.mp4 (startFromS: 0.25, clipEndS: 3.30, objectPosition: '48% 34%') on la Lucia es gira a contrallum i es veuen els flocs individuals brillant al sol + vectors cian sobre el cabell + prop examen 'PAU · FÍSICA DE BATXILLERAT'.",
+      "details": "clip_hair_prison_lucia.mp4 (startFromS: 1.20, clipEndS: 3.40, fx: 0.35, fy: 0.38, zoom: 1.12) net sense la tanca inicial ni fils sobreposats + prop examen + etiqueta 'FÍSICA DE BATXILLERAT'.",
       "sfx": [
         {
           "keyword": "secret",
@@ -73,10 +73,10 @@
         "consola"
       ],
       "visuals": [
-        "gameplay-hair-salon-lucia-0.8s-to-3.8s-no-baked-anim",
-        "gameplay-hair-salon-lucia-9.0s-to-13.1s-xray-spring-mesh-overlay"
+        "gameplay-hair-salon-lucia-8.8s-to-11.6s-no-baked-anim",
+        "gameplay-hair-salon-lucia-1.55s-to-3.85s-loose-hair-glowing-springs"
       ],
-      "details": "10,04-12,72s ('no hi ha cap animació gravada'): gameplay_hair_salon_lucia.mp4 (startFromS: 0.80, clipEndS: 3.50) amb timeline d'animació ratllada '0 FRAMES GRAVATS'. 12,72-17,08s ('per la teva consola, aquesta cabellera són milers de molles invisibles'): gameplay_hair_salon_lucia.mp4 (startFromS: 9.00, clipEndS: 13.36) amb escàner de raigs X que sobreescriu damunt dels flocs reals de la Lucia 12 cadenes de molles helicoïdals en ziga-zaga (#00F5D4 i #8B5CF6) + prop consola.",
+      "details": "10,04-12,72s ('no hi ha cap animació gravada'): gameplay_hair_salon_lucia.mp4 (startFromS: 8.80, clipEndS: 11.60) amb timeline d'animació ratllada '0 FRAMES'. 12,72-17,08s ('per la teva consola, aquesta cabellera són milers de molles invisibles'): gameplay_hair_salon_lucia.mp4 (startFromS: 1.55, clipEndS: 3.85, cabellera solta) amb 5 cadenes de molles corbades il·luminades estrictament damunt dels flocs reals + prop consola.",
       "sfx": [
         {
           "keyword": "gravada",
@@ -123,7 +123,7 @@
         "classroom-hud-clip-hair-mud-girl-0.1s-to-2.15s",
         "red-spring-disaster-preview-badge"
       ],
-      "details": "Escenari classroom amb finestra HUD superior mostrant clip_hair_mud_girl.mp4 (startFromS: 0.10, clipEndS: 2.15) on les cues reboten amb molles vermelles #FF3B5C descontrolades i alerta 'DESASTRE FÍSIC AMB EL CABELL'. A sota, estudiant amb examen i whiteboard.",
+      "details": "Escenari classroom amb finestra HUD superior mostrant clip_hair_mud_girl.mp4 (startFromS: 0.10, clipEndS: 2.15) on les cues reboten amb molles vermelles #FF3B5C descontrolades i alerta 'DESASTRE AMB EL CABELL'. A sota, estudiant amb examen i whiteboard.",
       "sfx": [
         {
           "keyword": "fórmula",
@@ -147,10 +147,10 @@
         "fire"
       ],
       "visuals": [
-        "old-gta-vice-city-2002-1.0s-to-3.8s-head-zoom-playmobil-helmet-overlay",
-        "old-gta-san-andreas-2004-1.0s-to-4.0s-odometer-100000-hairs-impossible"
+        "old-gta-vc-mercedes-and-tommy-rigid-hair-plus-real-playmobil",
+        "old-gta-3-claude-odometer-100000-hairs-impossible"
       ],
-      "details": "23,55-26,72s ('casc de Playmobil'): clip_old_gta_vice_city_2002_water.mp4 (startFromS: 1.00, clipEndS: 4.17, scale: 1.65, zoom al cap d'en Tommy Vercetti) amb un casc de Playmobil rígid taronja #F59E0B d'una sola peça que s'encaixa sobre el seu cabell poligonal a 26,33s. 26,72-30,13s ('perquè animar 100.000 pèls a mà és impossible'): clip_old_gta_san_andreas_2004_water.mp4 (startFromS: 1.00, clipEndS: 4.41) + comptador Odometer '100.000 PÈLS × 60 FPS' a 28,12s + consola en flames (fire).",
+      "details": "23,55-26,72s ('casc de Playmobil'): primers plans reals del cabell poligonal rígid a GTA Vice City (old_gta_vc_mercedes.jpg + old_gta_vc_tommy.jpg) amb aparició del ninot real playmobil_real.png al costat dret a 25,85s (sense tapar el personatge ni posar cap casc SVG). 26,72-30,13s ('animar 100.000 pèls a mà és impossible'): old_gta_3_claude.jpg + comptador Odometer 100.000 pèls + consola i fire a sota.",
       "sfx": [
         {
           "keyword": "Playmobil",
@@ -184,10 +184,10 @@
         ]
       },
       "visuals": [
-        "gameplay-hair-salon-lucia-12.3s-to-16.9s-ponytail-swing",
-        "n8-coupled-mass-spring-segments-overlay-hooke-60fps"
+        "gameplay-hair-salon-lucia-1.55s-to-3.85s-loose-hair",
+        "glowing-curved-springs-following-hair-strands-hooke-60fps"
       ],
-      "details": "gameplay_hair_salon_lucia.mp4 (startFromS: 12.30, clipEndS: 16.90, objectPosition: '50% 34%', scale: 1.16, on la Lucia porta la cua alta WAVY PONYTAIL i gira el cap a esquerra i dreta). Damunt de la cua i en una lupa lateral es dibuixa un floc dividit en N=8 segments amb nodes m1..m8 units per 7 molles helicoïdals (evolvePath #00F5D4 i #8B5CF6) + CabraExplica.",
+      "details": "gameplay_hair_salon_lucia.mp4 (startFromS: 1.55, clipEndS: 3.85, fx: 0.50, fy: 0.34, zoom: 1.14, cabellera solta llarga sense recollits). 3 cadenes paral·leles de molles corbades amb glow neó s'il·luminen seguint exactament la caiguda corba natural dels flocs solts + lupa inferior N=7 segments + CabraExplica.",
       "sfx": [
         {
           "keyword": "divideix",
@@ -248,10 +248,10 @@
       "voice": "Quan el personatge gira el cap o va en un descapotable, el primer nus s'estira, estira la molla del següent i la tensió viatja de dalt a baix de la cabellera creant aquest moviment natural.",
       "look": "math",
       "visuals": [
-        "gameplay-hair-salon-lucia-14.2s-to-16.5s-head-turn",
-        "cut-at-47.45s-to-clip-hair-convertible-wind-0.0s-to-2.2s-coupled-spring-wave-overlay"
+        "gameplay-hair-salon-lucia-0.3s-to-1.7s-loose-hair-head-turn",
+        "cut-at-45.20s-to-clip-hair-convertible-wind-0.0s-to-2.18s-coupled-spring-wave-overlay"
       ],
-      "details": "43,87-45,20s ('Quan el personatge gira el cap'): gameplay_hair_salon_lucia.mp4 (startFromS: 14.20, clipEndS: 15.53, gir de cap de la Lucia). 45,20-52,44s ('o va en un descapotable...'): tall exacte a clip_hair_convertible_wind.mp4 (startFromS: 0.00, clipEndS: 2.20, 0.70x en bucle, objectPosition: '38% 36%', scale: 1.18) on la noia va dreta al descapotable al vent. Sobreposada damunt de la seva cua rossa, una cadena de 6 nusos (Nus 1..Nus 6) i 5 molles mostra com s'estira el Nus 1 (46,74s), estira el següent i un pols de tensió (getPointAtLength + Trail) viatja (49,20s) de dalt a baix de la cabellera.",
+      "details": "43,87-45,20s ('Quan el personatge gira el cap'): gameplay_hair_salon_lucia.mp4 (startFromS: 0.30, clipEndS: 1.70, cabellera solta). 45,20-52,44s ('o va en un descapotable...'): clip_hair_convertible_wind.mp4 (startFromS: 0.00, clipEndS: 2.18) amb cadena de 6 nusos (1..6, ARREL a PUNTA) i pols lluminós amb Trail.",
       "sfx": [
         {
           "keyword": "descapotable",
@@ -398,7 +398,7 @@
         "katex-full-damped-oscillator-F-eq-minus-k-dx-minus-b-v",
         "damped-exponential-decay-curve-plus-clip-hair-rooftop-clean-0.85s-to-2.35s-settle-on-shoulders"
       ],
-      "details": "68,13-70,72s: brilla l'equació completa 'F_total = -k · Δx - b · v' i la corba esmorteïda 'x(t) = A e^(-γt) cos(ωt)' cau a zero dins l'envolupant exponencial mentre la barra d'energia baixa de 100% a 0%. 70,72-73,37s ('fins que el cabell s'atura suaument sobre les espatlles'): clip_hair_rooftop_clean.mp4 (startFromS: 0.85, clipEndS: 2.35, objectPosition: '50% 36%') exactament en el tram on la cabellera de la noia del terrat acaba el gir i reposa suaument sobre les espatlles (73,00s).",
+      "details": "68,13-70,72s: brilla l'equació completa 'F_total = -k · Δx - b · v' i la corba esmorteïda 'x(t) = A e^(-γt) cos(ωt)'. 70,72-73,37s ('fins que el cabell s'atura suaument sobre les espatlles'): s'amaga la targeta superior per veure netament clip_hair_rooftop_clean.mp4 (startFromS: 0.85, clipEndS: 2.35) amb dues corbes verdes suaus sobre les espatlles i l'etiqueta 'S'ATURA SUAUMENT SOBRE LES ESPATLLES'.",
       "sfx": [
         {
           "keyword": "equació",
@@ -426,10 +426,10 @@
         "car"
       ],
       "visuals": [
-        "gameplay-police-on-foot-sight-0.0s-to-5.3s-dot-product-vision-cone",
-        "cut-at-80.55s-to-gameplay-police-behind-wall-5.5s-to-9.5s-hidden-behind-obstacle"
+        "gameplay-police-on-foot-sight-0.0s-to-7.56s-mystery-vision-cone-no-formula-spoiler",
+        "cut-at-80.93s-to-gameplay-police-behind-wall-5.5s-to-7.5s-hidden-mystery"
       ],
-      "details": "Cliffhanger Part 4 amb tall sincronitzat: 73,37-80,93s ('la policia del joc per saber si t'ha vist'): gameplay_police_on_foot_sight.mp4 (startFromS: 0.00, clipEndS: 7.56) amb con de visió vectorial vermell sobre el policia ('T'HA VIST · u · v > 0'), fórmula del producte escalar i prop examen. 80,93-82,38s ('o si estàs amagat darrere seu'): tall a gameplay_police_behind_wall.mp4 (startFromS: 5.50, clipEndS: 6.95) amb vector bloquejat en verd/cian ('AMAGAT DARRERE SEU · u · v < 0').",
+      "details": "Cliffhanger Part 4 SENSE SPOILER de fórmula: 73,37-80,93s ('la policia del joc per saber si t'ha vist'): gameplay_police_on_foot_sight.mp4 amb con vermell ('POLICIA' / 'T'HA VIST?!') i targeta misteriosa bloquejada 'MATEMÀTIQUES DE SELECTIVITAT · PART 4' -> 'FÓRMULA SECRETA · ???'. 80,93-82,38s ('o si estàs amagat darrere seu'): gameplay_police_behind_wall.mp4 amb 'VISIÓ BLOQUEJADA' i 'AMAGAT DARRERE SEU · COM HO SAP?'.",
       "sfx": [
         {
           "keyword": "Selectivitat",
@@ -467,9 +467,6 @@
           "role": "jugador"
         }
       ],
-      "props": [
-        "consola"
-      ],
       "cabra": {
         "rol": "cta",
         "gestures": [
@@ -483,9 +480,9 @@
         ]
       },
       "visuals": [
-        "cabra-cta-follow-part4-police-vectors"
+        "cabra-cta-follow-part4-police"
       ],
-      "details": "Escenari city-night amb gameplay_police_car_chase.mp4 (0.00..2.50s) al fons + estudiant picant l'ullet + CabraCTA en primer pla prement el botó brillant 'SEGUEIX-ME · PART 4: LA POLICIA DEL GTA 6'.",
+      "details": "Escenari city-night amb gameplay_police_car_chase.mp4 (0.00..3.20s) al fons + estudiant + CabraCTA en primer pla + FollowCTA 'SEGUEIX-ME'.",
       "sfx": [
         {
           "keyword": "4",
